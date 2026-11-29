@@ -63,6 +63,8 @@ const routes = [
   'app/linelens/support',
   'app/cutplan/privacy',
   'app/cutplan/support',
+  'app/decibellab/privacy',
+  'app/decibellab/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',

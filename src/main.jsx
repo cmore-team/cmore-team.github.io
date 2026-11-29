@@ -59,6 +59,8 @@ import LinelensPrivacy from './pages/app/linelens/Privacy'
 import LinelensSupport from './pages/app/linelens/Support'
 import CutplanPrivacy from './pages/app/cutplan/Privacy'
 import CutplanSupport from './pages/app/cutplan/Support'
+import DecibellabPrivacy from './pages/app/decibellab/Privacy'
+import DecibellabSupport from './pages/app/decibellab/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -128,6 +130,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/linelens/support" element={<LinelensSupport />} />
         <Route path="/app/cutplan/privacy" element={<CutplanPrivacy />} />
         <Route path="/app/cutplan/support" element={<CutplanSupport />} />
+        <Route path="/app/decibellab/privacy" element={<DecibellabPrivacy />} />
+        <Route path="/app/decibellab/support" element={<DecibellabSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
