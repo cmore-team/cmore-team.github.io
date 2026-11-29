@@ -61,6 +61,10 @@ import CutplanPrivacy from './pages/app/cutplan/Privacy'
 import CutplanSupport from './pages/app/cutplan/Support'
 import DecibellabPrivacy from './pages/app/decibellab/Privacy'
 import DecibellabSupport from './pages/app/decibellab/Support'
+import RingcutPrivacy from './pages/app/ringcut/Privacy'
+import RingcutSupport from './pages/app/ringcut/Support'
+import BakescalePrivacy from './pages/app/bakescale/Privacy'
+import BakescaleSupport from './pages/app/bakescale/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -132,6 +136,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/cutplan/support" element={<CutplanSupport />} />
         <Route path="/app/decibellab/privacy" element={<DecibellabPrivacy />} />
         <Route path="/app/decibellab/support" element={<DecibellabSupport />} />
+        <Route path="/app/ringcut/privacy" element={<RingcutPrivacy />} />
+        <Route path="/app/ringcut/support" element={<RingcutSupport />} />
+        <Route path="/app/bakescale/privacy" element={<BakescalePrivacy />} />
+        <Route path="/app/bakescale/support" element={<BakescaleSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
