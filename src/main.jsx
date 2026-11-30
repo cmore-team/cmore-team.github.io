@@ -65,6 +65,12 @@ import RingcutPrivacy from './pages/app/ringcut/Privacy'
 import RingcutSupport from './pages/app/ringcut/Support'
 import BakescalePrivacy from './pages/app/bakescale/Privacy'
 import BakescaleSupport from './pages/app/bakescale/Support'
+import PulsetabataPrivacy from './pages/app/pulsetabata/Privacy'
+import PulsetabataSupport from './pages/app/pulsetabata/Support'
+import ReadaloudPrivacy from './pages/app/readaloud/Privacy'
+import ReadaloudSupport from './pages/app/readaloud/Support'
+import LandplotPrivacy from './pages/app/landplot/Privacy'
+import LandplotSupport from './pages/app/landplot/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -140,6 +146,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/ringcut/support" element={<RingcutSupport />} />
         <Route path="/app/bakescale/privacy" element={<BakescalePrivacy />} />
         <Route path="/app/bakescale/support" element={<BakescaleSupport />} />
+        <Route path="/app/pulsetabata/privacy" element={<PulsetabataPrivacy />} />
+        <Route path="/app/pulsetabata/support" element={<PulsetabataSupport />} />
+        <Route path="/app/readaloud/privacy" element={<ReadaloudPrivacy />} />
+        <Route path="/app/readaloud/support" element={<ReadaloudSupport />} />
+        <Route path="/app/landplot/privacy" element={<LandplotPrivacy />} />
+        <Route path="/app/landplot/support" element={<LandplotSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
