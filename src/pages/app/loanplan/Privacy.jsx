@@ -21,7 +21,7 @@ export default function LoanplanPrivacy() {
           <span className="inline-block px-3 py-1 text-xs font-medium tracking-wider text-gray-400 border border-white/20 rounded-full">대출 상환 계산기</span>
         </div>
         <h1 className="text-3xl md:text-4xl font-bold mb-2">개인정보 처리방침</h1>
-        <p className="text-gray-500 text-sm mb-12">시행일: 2026년 7월</p>
+        <p className="text-gray-500 text-sm mb-12">시행일: 2026년 11월 (동의형 익명 사용 통계 안내 반영)</p>
         <div className="space-y-8 text-gray-300 leading-relaxed">
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">한 줄 요약</h2>
@@ -42,6 +42,13 @@ export default function LoanplanPrivacy() {
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">아동의 개인정보</h2>
             <p className="text-gray-400">이 앱은 개인정보를 수집하지 않으므로 아동의 개인정보 역시 수집하지 않습니다.</p>
+          </section>
+          <section>
+            <h2 className="text-xl font-semibold text-white mb-3">익명 사용 통계 (PostHog, 동의 시에만)</h2>
+            <p className="text-gray-400">앱 품질을 개선하기 위한 익명 사용 통계를 선택할 수 있습니다. 첫 화면 안내에서 &ldquo;보내기&rdquo;를 누르거나 설정의 &ldquo;익명 사용 통계 보내기&rdquo;를 켠 경우에만 통계 서비스 <a className="text-white underline" href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">PostHog</a>(미국 지역 서버)로 전송하며, 동의하지 않으면 SDK를 시작하지 않고 아무것도 보내지 않습니다.</p>
+            <p className="text-gray-400 mt-2"><strong className="text-white">보내는 것</strong> — 앱 실행, 상환 계산·비교·저장 여부, 구매 화면 열기 같은 기능 사용 이벤트와 기기에서 무작위로 만든 익명 통계 ID(Apple 식별자나 광고 식별자가 아님), 그리고 앱 버전·OS 버전·기기 모델·화면 크기·언어·시간대·네트워크 종류입니다. PostHog의 자동 수집, 화면 녹화, 설문, IP 기반 위치 확인(GeoIP)은 모두 꺼 두었으며 접속 IP는 저장하지 않습니다.</p>
+            <p className="text-gray-400 mt-2"><strong className="text-white">절대 보내지 않는 것</strong> — 대출 금액·금리·기간 등 입력한 상환 계산 값과 시나리오는 어떤 경우에도 기기 밖으로 전송되지 않습니다.</p>
+            <p className="text-gray-400 mt-2">설정에서 &ldquo;익명 사용 통계 보내기&rdquo;를 끄면 즉시 전송을 중단하고 이 기기에 저장된 통계 ID를 지웁니다. 다시 켜면 이전과 이어지지 않는 새 ID가 생성됩니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">문의</h2>
