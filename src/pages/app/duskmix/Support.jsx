@@ -19,7 +19,7 @@ export default function DuskmixSupport() {
       <main className="max-w-3xl mx-auto px-6 pt-28 pb-20">
         <div className="mb-4">
           <span className="inline-block px-3 py-1 text-xs font-medium tracking-wider text-gray-400 border border-white/20 rounded-full">
-            DuskMix — 수면 백색소음 믹서
+            DuskMix — 브라운·그린 노이즈 믹서
           </span>
         </div>
         <h1 className="text-3xl md:text-4xl font-bold mb-2">고객 지원 · Support</h1>
@@ -27,7 +27,7 @@ export default function DuskmixSupport() {
         <div className="space-y-8 text-gray-300 leading-relaxed">
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">문의 안내</h2>
-            <p className="text-gray-400">실시간 합성 사운드 믹싱, 백그라운드 재생, 페이드아웃 수면 타이머 또는 앱 내 구입 복원에 관한 문의는 아래 메일로 보내주세요.</p>
+            <p className="text-gray-400">브라운·그린 노이즈 실시간 합성 믹싱, 집중·수면 페이드아웃 타이머, 백그라운드 재생 또는 앱 내 구입 복원에 관한 문의는 아래 메일로 보내주세요.</p>
             <p className="text-gray-400 mt-3">이메일: <a className="text-white underline" href="mailto:hunny3790@gmail.com">hunny3790@gmail.com</a></p>
           </section>
           <section>
