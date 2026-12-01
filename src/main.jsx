@@ -83,6 +83,12 @@ import SplitbandPrivacy from './pages/app/splitband/Privacy'
 import SplitbandSupport from './pages/app/splitband/Support'
 import PayloadlabPrivacy from './pages/app/payloadlab/Privacy'
 import PayloadlabSupport from './pages/app/payloadlab/Support'
+import PourdialPrivacy from './pages/app/pourdial/Privacy'
+import PourdialSupport from './pages/app/pourdial/Support'
+import SizebridgePrivacy from './pages/app/sizebridge/Privacy'
+import SizebridgeSupport from './pages/app/sizebridge/Support'
+import BarloadPrivacy from './pages/app/barload/Privacy'
+import BarloadSupport from './pages/app/barload/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -176,6 +182,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/splitband/support" element={<SplitbandSupport />} />
         <Route path="/app/payloadlab/privacy" element={<PayloadlabPrivacy />} />
         <Route path="/app/payloadlab/support" element={<PayloadlabSupport />} />
+        <Route path="/app/pourdial/privacy" element={<PourdialPrivacy />} />
+        <Route path="/app/pourdial/support" element={<PourdialSupport />} />
+        <Route path="/app/sizebridge/privacy" element={<SizebridgePrivacy />} />
+        <Route path="/app/sizebridge/support" element={<SizebridgeSupport />} />
+        <Route path="/app/barload/privacy" element={<BarloadPrivacy />} />
+        <Route path="/app/barload/support" element={<BarloadSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
