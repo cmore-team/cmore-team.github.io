@@ -71,6 +71,12 @@ import ReadaloudPrivacy from './pages/app/readaloud/Privacy'
 import ReadaloudSupport from './pages/app/readaloud/Support'
 import LandplotPrivacy from './pages/app/landplot/Privacy'
 import LandplotSupport from './pages/app/landplot/Support'
+import RiseproofPrivacy from './pages/app/riseproof/Privacy'
+import RiseproofSupport from './pages/app/riseproof/Support'
+import RoamphrasePrivacy from './pages/app/roamphrase/Privacy'
+import RoamphraseSupport from './pages/app/roamphrase/Support'
+import DuskmixPrivacy from './pages/app/duskmix/Privacy'
+import DuskmixSupport from './pages/app/duskmix/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -152,6 +158,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/readaloud/support" element={<ReadaloudSupport />} />
         <Route path="/app/landplot/privacy" element={<LandplotPrivacy />} />
         <Route path="/app/landplot/support" element={<LandplotSupport />} />
+        <Route path="/app/riseproof/privacy" element={<RiseproofPrivacy />} />
+        <Route path="/app/riseproof/support" element={<RiseproofSupport />} />
+        <Route path="/app/roamphrase/privacy" element={<RoamphrasePrivacy />} />
+        <Route path="/app/roamphrase/support" element={<RoamphraseSupport />} />
+        <Route path="/app/duskmix/privacy" element={<DuskmixPrivacy />} />
+        <Route path="/app/duskmix/support" element={<DuskmixSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
