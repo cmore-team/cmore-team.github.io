@@ -77,6 +77,12 @@ import RoamphrasePrivacy from './pages/app/roamphrase/Privacy'
 import RoamphraseSupport from './pages/app/roamphrase/Support'
 import DuskmixPrivacy from './pages/app/duskmix/Privacy'
 import DuskmixSupport from './pages/app/duskmix/Support'
+import RetaindeckPrivacy from './pages/app/retaindeck/Privacy'
+import RetaindeckSupport from './pages/app/retaindeck/Support'
+import SplitbandPrivacy from './pages/app/splitband/Privacy'
+import SplitbandSupport from './pages/app/splitband/Support'
+import PayloadlabPrivacy from './pages/app/payloadlab/Privacy'
+import PayloadlabSupport from './pages/app/payloadlab/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -164,6 +170,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/roamphrase/support" element={<RoamphraseSupport />} />
         <Route path="/app/duskmix/privacy" element={<DuskmixPrivacy />} />
         <Route path="/app/duskmix/support" element={<DuskmixSupport />} />
+        <Route path="/app/retaindeck/privacy" element={<RetaindeckPrivacy />} />
+        <Route path="/app/retaindeck/support" element={<RetaindeckSupport />} />
+        <Route path="/app/splitband/privacy" element={<SplitbandPrivacy />} />
+        <Route path="/app/splitband/support" element={<SplitbandSupport />} />
+        <Route path="/app/payloadlab/privacy" element={<PayloadlabPrivacy />} />
+        <Route path="/app/payloadlab/support" element={<PayloadlabSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
