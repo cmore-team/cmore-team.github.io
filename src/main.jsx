@@ -107,6 +107,12 @@ import MargindeskPrivacy from './pages/app/margindesk/Privacy'
 import MargindeskSupport from './pages/app/margindesk/Support'
 import JetshiftPrivacy from './pages/app/jetshift/Privacy'
 import JetshiftSupport from './pages/app/jetshift/Support'
+import ChromaspecPrivacy from './pages/app/chromaspec/Privacy'
+import ChromaspecSupport from './pages/app/chromaspec/Support'
+import FermentlogPrivacy from './pages/app/fermentlog/Privacy'
+import FermentlogSupport from './pages/app/fermentlog/Support'
+import VelodialPrivacy from './pages/app/velodial/Privacy'
+import VelodialSupport from './pages/app/velodial/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -224,6 +230,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/margindesk/support" element={<MargindeskSupport />} />
         <Route path="/app/jetshift/privacy" element={<JetshiftPrivacy />} />
         <Route path="/app/jetshift/support" element={<JetshiftSupport />} />
+        <Route path="/app/chromaspec/privacy" element={<ChromaspecPrivacy />} />
+        <Route path="/app/chromaspec/support" element={<ChromaspecSupport />} />
+        <Route path="/app/fermentlog/privacy" element={<FermentlogPrivacy />} />
+        <Route path="/app/fermentlog/support" element={<FermentlogSupport />} />
+        <Route path="/app/velodial/privacy" element={<VelodialPrivacy />} />
+        <Route path="/app/velodial/support" element={<VelodialSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
