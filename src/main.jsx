@@ -101,6 +101,12 @@ import SubnetcraftPrivacy from './pages/app/subnetcraft/Privacy'
 import SubnetcraftSupport from './pages/app/subnetcraft/Support'
 import PackledgerPrivacy from './pages/app/packledger/Privacy'
 import PackledgerSupport from './pages/app/packledger/Support'
+import TempogridPrivacy from './pages/app/tempogrid/Privacy'
+import TempogridSupport from './pages/app/tempogrid/Support'
+import MargindeskPrivacy from './pages/app/margindesk/Privacy'
+import MargindeskSupport from './pages/app/margindesk/Support'
+import JetshiftPrivacy from './pages/app/jetshift/Privacy'
+import JetshiftSupport from './pages/app/jetshift/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -212,6 +218,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/subnetcraft/support" element={<SubnetcraftSupport />} />
         <Route path="/app/packledger/privacy" element={<PackledgerPrivacy />} />
         <Route path="/app/packledger/support" element={<PackledgerSupport />} />
+        <Route path="/app/tempogrid/privacy" element={<TempogridPrivacy />} />
+        <Route path="/app/tempogrid/support" element={<TempogridSupport />} />
+        <Route path="/app/margindesk/privacy" element={<MargindeskPrivacy />} />
+        <Route path="/app/margindesk/support" element={<MargindeskSupport />} />
+        <Route path="/app/jetshift/privacy" element={<JetshiftPrivacy />} />
+        <Route path="/app/jetshift/support" element={<JetshiftSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
