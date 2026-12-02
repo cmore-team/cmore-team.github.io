@@ -49,6 +49,7 @@ export default function GeckonotePrivacy() {
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">가족 공유(선택)</h2>
           <p className="text-gray-400">설정 &gt; 가족 초대로 공유를 켜면, 공유한 개체와 기록이 Apple iCloud(CloudKit) 공유를 통해 초대한 가족에게 전달됩니다. 이 데이터는 사용자의 iCloud 계정에 저장되며 개발자는 그 내용을 볼 수 없습니다.</p>
+          <p className="text-gray-400 mt-3">개체 설정 &gt; 함께 보기 &gt; 링크로 초대를 쓰면(로그인 필요), 그 개체의 이름과 케어·체중 기록이 게코노트 서버(<code>gecko-api.cmore.dev</code>)에 저장되어 초대를 받은 계정과 함께 보입니다. 초대 링크는 해시값만 저장하며, 공유를 끄거나 계정을 삭제하면 서버에서 함께 지워집니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">보관 기간과 삭제</h2>
