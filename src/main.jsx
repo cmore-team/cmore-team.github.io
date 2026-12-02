@@ -95,6 +95,12 @@ import StitchgaugePrivacy from './pages/app/stitchgauge/Privacy'
 import StitchgaugeSupport from './pages/app/stitchgauge/Support'
 import ChordatlasPrivacy from './pages/app/chordatlas/Privacy'
 import ChordatlasSupport from './pages/app/chordatlas/Support'
+import QuotefolioPrivacy from './pages/app/quotefolio/Privacy'
+import QuotefolioSupport from './pages/app/quotefolio/Support'
+import SubnetcraftPrivacy from './pages/app/subnetcraft/Privacy'
+import SubnetcraftSupport from './pages/app/subnetcraft/Support'
+import PackledgerPrivacy from './pages/app/packledger/Privacy'
+import PackledgerSupport from './pages/app/packledger/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -200,6 +206,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/stitchgauge/support" element={<StitchgaugeSupport />} />
         <Route path="/app/chordatlas/privacy" element={<ChordatlasPrivacy />} />
         <Route path="/app/chordatlas/support" element={<ChordatlasSupport />} />
+        <Route path="/app/quotefolio/privacy" element={<QuotefolioPrivacy />} />
+        <Route path="/app/quotefolio/support" element={<QuotefolioSupport />} />
+        <Route path="/app/subnetcraft/privacy" element={<SubnetcraftPrivacy />} />
+        <Route path="/app/subnetcraft/support" element={<SubnetcraftSupport />} />
+        <Route path="/app/packledger/privacy" element={<PackledgerPrivacy />} />
+        <Route path="/app/packledger/support" element={<PackledgerSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
