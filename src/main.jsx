@@ -89,6 +89,12 @@ import SizebridgePrivacy from './pages/app/sizebridge/Privacy'
 import SizebridgeSupport from './pages/app/sizebridge/Support'
 import BarloadPrivacy from './pages/app/barload/Privacy'
 import BarloadSupport from './pages/app/barload/Support'
+import SunarcPrivacy from './pages/app/sunarc/Privacy'
+import SunarcSupport from './pages/app/sunarc/Support'
+import StitchgaugePrivacy from './pages/app/stitchgauge/Privacy'
+import StitchgaugeSupport from './pages/app/stitchgauge/Support'
+import ChordatlasPrivacy from './pages/app/chordatlas/Privacy'
+import ChordatlasSupport from './pages/app/chordatlas/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -188,6 +194,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/sizebridge/support" element={<SizebridgeSupport />} />
         <Route path="/app/barload/privacy" element={<BarloadPrivacy />} />
         <Route path="/app/barload/support" element={<BarloadSupport />} />
+        <Route path="/app/sunarc/privacy" element={<SunarcPrivacy />} />
+        <Route path="/app/sunarc/support" element={<SunarcSupport />} />
+        <Route path="/app/stitchgauge/privacy" element={<StitchgaugePrivacy />} />
+        <Route path="/app/stitchgauge/support" element={<StitchgaugeSupport />} />
+        <Route path="/app/chordatlas/privacy" element={<ChordatlasPrivacy />} />
+        <Route path="/app/chordatlas/support" element={<ChordatlasSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
