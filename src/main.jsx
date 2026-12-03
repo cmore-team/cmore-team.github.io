@@ -119,6 +119,12 @@ import ShipcheckPrivacy from './pages/app/shipcheck/Privacy'
 import ShipcheckSupport from './pages/app/shipcheck/Support'
 import ShiftloomPrivacy from './pages/app/shiftloom/Privacy'
 import ShiftloomSupport from './pages/app/shiftloom/Support'
+import UnitcartPrivacy from './pages/app/unitcart/Privacy'
+import UnitcartSupport from './pages/app/unitcart/Support'
+import GradecraftPrivacy from './pages/app/gradecraft/Privacy'
+import GradecraftSupport from './pages/app/gradecraft/Support'
+import TrailpacePrivacy from './pages/app/trailpace/Privacy'
+import TrailpaceSupport from './pages/app/trailpace/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -248,6 +254,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/shipcheck/support" element={<ShipcheckSupport />} />
         <Route path="/app/shiftloom/privacy" element={<ShiftloomPrivacy />} />
         <Route path="/app/shiftloom/support" element={<ShiftloomSupport />} />
+        <Route path="/app/unitcart/privacy" element={<UnitcartPrivacy />} />
+        <Route path="/app/unitcart/support" element={<UnitcartSupport />} />
+        <Route path="/app/gradecraft/privacy" element={<GradecraftPrivacy />} />
+        <Route path="/app/gradecraft/support" element={<GradecraftSupport />} />
+        <Route path="/app/trailpace/privacy" element={<TrailpacePrivacy />} />
+        <Route path="/app/trailpace/support" element={<TrailpaceSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
