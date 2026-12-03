@@ -113,6 +113,10 @@ import FermentlogPrivacy from './pages/app/fermentlog/Privacy'
 import FermentlogSupport from './pages/app/fermentlog/Support'
 import VelodialPrivacy from './pages/app/velodial/Privacy'
 import VelodialSupport from './pages/app/velodial/Support'
+import SiteproofPrivacy from './pages/app/siteproof/Privacy'
+import SiteproofSupport from './pages/app/siteproof/Support'
+import ShipcheckPrivacy from './pages/app/shipcheck/Privacy'
+import ShipcheckSupport from './pages/app/shipcheck/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -236,6 +240,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/fermentlog/support" element={<FermentlogSupport />} />
         <Route path="/app/velodial/privacy" element={<VelodialPrivacy />} />
         <Route path="/app/velodial/support" element={<VelodialSupport />} />
+        <Route path="/app/siteproof/privacy" element={<SiteproofPrivacy />} />
+        <Route path="/app/siteproof/support" element={<SiteproofSupport />} />
+        <Route path="/app/shipcheck/privacy" element={<ShipcheckPrivacy />} />
+        <Route path="/app/shipcheck/support" element={<ShipcheckSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
