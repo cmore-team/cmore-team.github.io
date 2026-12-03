@@ -121,6 +121,8 @@ const routes = [
   'app/siteproof/support',
   'app/shipcheck/privacy',
   'app/shipcheck/support',
+  'app/shiftloom/privacy',
+  'app/shiftloom/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',
