@@ -133,6 +133,8 @@ import ScoretablePrivacy from './pages/app/scoretable/Privacy'
 import ScoretableSupport from './pages/app/scoretable/Support'
 import TracepanePrivacy from './pages/app/tracepane/Privacy'
 import TracepaneSupport from './pages/app/tracepane/Support'
+import ModutilePrivacy from './pages/app/modutile/Privacy'
+import ModutileSupport from './pages/app/modutile/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -276,6 +278,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/scoretable/support" element={<ScoretableSupport />} />
         <Route path="/app/tracepane/privacy" element={<TracepanePrivacy />} />
         <Route path="/app/tracepane/support" element={<TracepaneSupport />} />
+        <Route path="/app/modutile/privacy" element={<ModutilePrivacy />} />
+        <Route path="/app/modutile/support" element={<ModutileSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
