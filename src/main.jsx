@@ -131,6 +131,8 @@ import AtmogaugePrivacy from './pages/app/atmogauge/Privacy'
 import AtmogaugeSupport from './pages/app/atmogauge/Support'
 import ScoretablePrivacy from './pages/app/scoretable/Privacy'
 import ScoretableSupport from './pages/app/scoretable/Support'
+import TracepanePrivacy from './pages/app/tracepane/Privacy'
+import TracepaneSupport from './pages/app/tracepane/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -272,6 +274,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/atmogauge/support" element={<AtmogaugeSupport />} />
         <Route path="/app/scoretable/privacy" element={<ScoretablePrivacy />} />
         <Route path="/app/scoretable/support" element={<ScoretableSupport />} />
+        <Route path="/app/tracepane/privacy" element={<TracepanePrivacy />} />
+        <Route path="/app/tracepane/support" element={<TracepaneSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />

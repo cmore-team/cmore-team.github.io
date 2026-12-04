@@ -135,6 +135,8 @@ const routes = [
   'app/atmogauge/support',
   'app/scoretable/privacy',
   'app/scoretable/support',
+  'app/tracepane/privacy',
+  'app/tracepane/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',
