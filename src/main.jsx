@@ -125,6 +125,12 @@ import GradecraftPrivacy from './pages/app/gradecraft/Privacy'
 import GradecraftSupport from './pages/app/gradecraft/Support'
 import TrailpacePrivacy from './pages/app/trailpace/Privacy'
 import TrailpaceSupport from './pages/app/trailpace/Support'
+import PagepacePrivacy from './pages/app/pagepace/Privacy'
+import PagepaceSupport from './pages/app/pagepace/Support'
+import AtmogaugePrivacy from './pages/app/atmogauge/Privacy'
+import AtmogaugeSupport from './pages/app/atmogauge/Support'
+import ScoretablePrivacy from './pages/app/scoretable/Privacy'
+import ScoretableSupport from './pages/app/scoretable/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -260,6 +266,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/gradecraft/support" element={<GradecraftSupport />} />
         <Route path="/app/trailpace/privacy" element={<TrailpacePrivacy />} />
         <Route path="/app/trailpace/support" element={<TrailpaceSupport />} />
+        <Route path="/app/pagepace/privacy" element={<PagepacePrivacy />} />
+        <Route path="/app/pagepace/support" element={<PagepaceSupport />} />
+        <Route path="/app/atmogauge/privacy" element={<AtmogaugePrivacy />} />
+        <Route path="/app/atmogauge/support" element={<AtmogaugeSupport />} />
+        <Route path="/app/scoretable/privacy" element={<ScoretablePrivacy />} />
+        <Route path="/app/scoretable/support" element={<ScoretableSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
