@@ -29,7 +29,7 @@ export default function WattcalcSupport() {
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">자주 묻는 질문</h2>
-            <p className="text-gray-400"><strong className="text-white">Q. 계산 결과가 맞는지 어떻게 믿나요?</strong><br/>옴의 법칙과 전압강하 공식은 알려진 기준값으로 자동 테스트를 거칩니다. 그래도 최종 판단은 현장 규정과 도면을 따르세요. 이 앱은 빠른 산출 도구이며 설계를 대체하지 않습니다.</p>
+            <p className="text-gray-400"><strong className="text-white">Q. 계산 결과가 맞는지 어떻게 믿나요?</strong><br/>옴의 법칙·전력, 전압강하, 전선 굵기·차단기, 전선관 점유율, 접지선 굵기 계산과 허용전류표는 손으로 검산한 기준값으로 자동 테스트를 거칩니다. 그래도 최종 판단은 현장 규정과 도면을 따르세요. 이 앱은 빠른 산출 도구이며 설계를 대체하지 않습니다.</p>
             <p className="text-gray-400"><strong className="text-white">Q. 구독인가요?</strong><br/>아닙니다. 전체 해제는 1회 결제 상품이며 자동 갱신되지 않습니다.</p>
             <p className="text-gray-400"><strong className="text-white">Q. 무료로 어디까지 되나요?</strong><br/>옴의 법칙·전력, 전력·전류 계산기와 허용전류표는 무료입니다. 결제가 해제하는 것은 전압강하, 전선 굵기·차단기, 전선관 굵기·점유율, 접지선 굵기 계산기 4종과 현장 프리셋 저장입니다.</p>
             <p className="text-gray-400"><strong className="text-white">Q. 기기를 바꾸면 구매가 유지되나요?</strong><br/>같은 Apple 계정이라면 설정 화면의 '구매 복원'으로 복원됩니다.</p>
