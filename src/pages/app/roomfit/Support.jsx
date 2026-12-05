@@ -30,7 +30,7 @@ export default function RoomfitSupport() {
         <div className="space-y-8 text-gray-300 leading-relaxed">
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">앱 소개</h2>
-            <p className="text-gray-400">RoomFit은 이사 갈 집의 방을 도면으로 만들고, 지금 쓰는 가구를 실제 크기로 놓아 들어가는지 미리 확인하는 앱입니다. 가구끼리 겹치거나 벽을 넘으면, 문이 열리는 자리를 가리면, 가구 사이 통로가 60cm보다 좁으면 바로 알려 줍니다. 계정과 서버가 없고 도면·치수·가구 배치·메모 같은 방 데이터는 모두 기기 안에만 있습니다.</p>
+            <p className="text-gray-400">RoomFit은 이사 갈 집의 방을 도면으로 만들고, 지금 쓰는 가구를 실제 크기로 놓아 들어가는지 미리 확인하는 앱입니다. 가구끼리 겹치거나 벽을 넘으면, 문이 열리는 자리를 가리면, 가구 사이 통로가 60cm보다 좁으면 바로 알려 줍니다. 회원가입이 없고 방 데이터를 저장하는 개발자 서버도 없어서, 도면·치수·가구 배치·메모 같은 방 데이터는 기기(와 사용자가 켜 둔 iOS 기기 백업)에만 있습니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">사용 방법</h2>
