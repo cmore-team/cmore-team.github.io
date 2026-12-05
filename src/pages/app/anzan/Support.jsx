@@ -54,8 +54,8 @@ export default function AnzanSupport() {
                 <RotateCcw className="w-5 h-5 text-cyan-300 mb-3" />
                 <h3 className="text-white font-medium mb-2">Restore purchases</h3>
                 <p className="text-sm">
-                  Open the Pro screen and use Restore Purchases. Purchases and subscriptions are
-                  managed through your Apple Account.
+                  Use Restore Purchases on the Pro screen or in Settings. It restores both Pro
+                  subscriptions and the Lifetime purchase, which are tied to your Apple Account.
                 </p>
               </div>
               <div className="p-4 rounded-xl border border-white/10 bg-white/5">
@@ -70,8 +70,11 @@ export default function AnzanSupport() {
                 <ShieldCheck className="w-5 h-5 text-cyan-300 mb-3" />
                 <h3 className="text-white font-medium mb-2">Privacy</h3>
                 <p className="text-sm">
-                  Anzan does not require an account and stores practice progress on your device. Read
-                  the full privacy policy for details.
+                  Anzan does not require an account and stores practice progress on your device.
+                  Usage analytics, including purchase and restore events, is sent only if you opt in. If
+                  you are signed in to Game Center, scores from completed 90-second sprints are posted to
+                  a leaderboard that other Game Center players can see. Read the full privacy policy for
+                  details.
                 </p>
               </div>
             </div>
