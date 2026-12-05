@@ -27,7 +27,7 @@ export default function AnzanPrivacy() {
           </span>
         </div>
         <h1 className="text-3xl md:text-4xl font-bold mb-2">Privacy Policy</h1>
-        <p className="text-gray-500 text-sm mb-12">Effective Date: November 17, 2026</p>
+        <p className="text-gray-500 text-sm mb-12">Effective Date: December 5, 2026</p>
 
         <div className="space-y-10 text-gray-400 leading-relaxed">
           <p>
@@ -48,6 +48,8 @@ export default function AnzanPrivacy() {
                   and reminder settings are stored locally on your device, not uploaded as a database
                   or cloud backup. Selected usage and result summaries are sent for analytics as
                   described below; this does not mean that all information about your practice stays local.
+                  If you are signed in to Game Center, the score of each completed 90-second sprint is also
+                  submitted to the app&apos;s Game Center leaderboard, as described under Third-Party Services.
                 </p>
               </div>
               <div className="p-4 rounded-xl border border-white/10 bg-white/5">
@@ -65,7 +67,9 @@ export default function AnzanPrivacy() {
                   If you choose an in-app purchase, the purchase is handled by Apple StoreKit. CMORE
                   does not receive or store your payment card information through the app. Separately,
                   we send purchase-start, pending, cancellation, failure and successful-purchase events
-                  with the selected product identifier to TelemetryDeck to understand the purchase flow.
+                  with the selected product identifier, and restore-start, restore-success, restore-not-found
+                  and restore-failure events, to TelemetryDeck to understand the purchase flow. Failure events
+                  carry a short reason code (for example, network or cancelled), never error text.
                   These events do not contain payment card details or StoreKit transaction identifiers.
                 </p>
               </div>
@@ -73,12 +77,17 @@ export default function AnzanPrivacy() {
                 <h3 className="text-white font-medium mb-2">iOS Usage Analytics</h3>
                 <p className="text-sm">
                   Our own HTTPS client sends events to TelemetryDeck to help us understand and improve
-                  app use, training and purchases. Events include app launches, training starts,
+                  app use, training and purchases. Events include app launches and the first launch,
+                  the first solved problem and each mode&apos;s first completion, training starts,
                   completions and exits, progress and level-report views, mental-math-age test actions,
-                  daily puzzle completions, paywall views and reminder interactions. Depending on the
-                  event, summaries include mode, timed status, scores, attempts, mistakes, best combo,
-                  session count, level, streak and the calculated mental-math-age game result. That
-                  result is not your actual age or a medical assessment.
+                  daily puzzle completions, Today card taps, paywall views, reminder interactions and
+                  reminder invitations, notification actions, opening the app from a widget or App
+                  Shortcut, opening Game Center, and review-prompt requests. Depending on the event,
+                  summaries include mode, timed status, scores, attempts, mistakes, best combo, session
+                  count, level, streak, difficulty preset, test stage and retake status, where the paywall
+                  was opened and for which feature, the selected action, shortcut or trigger, a coarse
+                  days-since-install range, and the calculated mental-math-age game result. That result
+                  is not your actual age or a medical assessment.
                 </p>
               </div>
               <div className="p-4 rounded-xl border border-white/10 bg-white/5">
@@ -139,6 +148,26 @@ export default function AnzanPrivacy() {
                   >
                     Apple Privacy Policy
                   </a>
+                </p>
+              </div>
+              <div className="flex items-start gap-3">
+                <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-gray-500 shrink-0" />
+                <p className="text-sm">
+                  <strong className="text-white">Apple Game Center</strong> (90-second sprint leaderboard, iOS) &mdash;
+                  after you finish an eligible 90-second sprint, the app asks iOS to sign you in to Game
+                  Center. If you are signed in, that sprint&apos;s score is submitted to the app&apos;s Game Center
+                  leaderboard with your Game Center player profile, and leaderboard entries can be visible to
+                  other Game Center players. Game Center is operated by Apple; you can sign out in iOS
+                  Settings. See the{' '}
+                  <a
+                    href="https://www.apple.com/legal/privacy/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-400 hover:text-blue-300 underline underline-offset-2"
+                  >
+                    Apple Privacy Policy
+                  </a>
+                  .
                 </p>
               </div>
               <div className="flex items-start gap-3">
@@ -215,9 +244,10 @@ export default function AnzanPrivacy() {
               </li>
               <li className="flex items-start gap-3">
                 <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-gray-500 shrink-0" />
-                Resetting progress clears the local progress covered by that action; deleting the app
-                removes its local app data. Neither action deletes usage or purchase analytics already
-                transmitted to TelemetryDeck, including aggregate analytics, or data held by Apple or Google.
+                The app has no in-app option to erase practice progress; deleting the app removes its
+                local app data, including practice progress. Deleting the app does not delete usage or
+                purchase analytics already transmitted to TelemetryDeck or PostHog, including aggregate
+                analytics, Game Center scores already submitted, or data held by Apple or Google.
               </li>
               <li className="flex items-start gap-3">
                 <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-gray-500 shrink-0" />
