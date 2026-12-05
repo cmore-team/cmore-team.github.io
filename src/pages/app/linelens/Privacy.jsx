@@ -27,7 +27,7 @@ export default function LinelensPrivacy() {
           </span>
         </div>
         <h1 className="text-3xl md:text-4xl font-bold mb-2">개인정보 처리방침 · Privacy Policy</h1>
-        <p className="text-gray-500 text-sm mb-12">시행일: 2026년 11월 26일 · Effective Date: November 26, 2026</p>
+        <p className="text-gray-500 text-sm mb-12">시행일: 2026년 12월 5일 · Effective Date: December 5, 2026</p>
 
         <div className="space-y-8 text-gray-300 leading-relaxed">
           <section>
@@ -36,15 +36,15 @@ export default function LinelensPrivacy() {
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">2. 카메라·마이크·사진 보관함 권한</h2>
-            <p className="text-gray-400">카메라와 마이크 권한은 대본을 보며 영상을 촬영하고 기기 내 음성 감지(Voice Pace)로 스크롤을 자동 일시정지하는 데에만 사용됩니다. 사진 보관함 추가 권한은 촬영이 끝난 영상을 사용자의 아이폰 사진 앱에 저장하는 용도로만 사용됩니다.</p>
+            <p className="text-gray-400">카메라와 마이크 권한은 대본을 보며 영상(음성 포함)을 촬영하고 기기 내 음성 감지(Voice Pace)로 스크롤을 자동 일시정지하는 데에만 사용됩니다. 사진 보관함 추가 권한은 촬영이 끝난 영상을 사용자의 아이폰 사진 앱에 저장하는 용도로만 사용됩니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">3. 데이터 보관 및 삭제</h2>
-            <p className="text-gray-400">모든 대본은 사용자 기기 내부에만 저장되며, 촬영된 영상은 사용자 사진 앱에만 저장됩니다. 앱에서 대본을 삭제하거나 앱을 삭제하면 로컬 대본 데이터도 즉시 삭제됩니다.</p>
+            <p className="text-gray-400">대본은 이 기기의 앱 저장 공간에만 보관되며 서버로 보내지 않고 클라우드 동기화도 하지 않습니다. 다만 사용자가 켜 둔 iPhone 기기 백업(iCloud 백업 또는 Finder 백업)에는 다른 앱 데이터처럼 포함될 수 있습니다. 촬영된 영상은 사용자 사진 앱에만 저장됩니다. 앱에서 대본을 삭제하면 해당 대본이, 앱을 삭제하면 이 기기의 대본 데이터가 삭제됩니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">4. Privacy Policy (English Summary)</h2>
-            <p className="text-gray-400">LineLens collects zero personal data, video, audio, or scripts. Camera and microphone permissions are used solely on-device for video recording and local voice-activity pacing. Recorded videos are saved directly to your Photos library. In-app purchases are processed exclusively by Apple StoreKit.</p>
+            <p className="text-gray-400">LineLens collects zero personal data, video, audio, or scripts. Camera and microphone permissions are used solely on-device for video recording (including its audio) and local voice-activity pacing. Scripts stay in the app's storage on this device and are never sent to a server or synced to a cloud, though they can be included in the device backups you enable (iCloud Backup or a Finder backup). Recorded videos are saved directly to your Photos library. In-app purchases are processed exclusively by Apple StoreKit.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">5. 문의 · Contact</h2>
