@@ -32,11 +32,11 @@ export default function LunediarySupport() {
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">기록 백업·옮기기 · Backup</h2>
-            <p className="text-gray-400">기록은 기기에만 저장되므로 기기를 바꾸기 전에 설정의 JSON 백업으로 파일을 저장한 뒤 새 기기에서 복원하세요. 앱을 삭제하면 백업하지 않은 기록은 복구할 수 없습니다. / Records live only on this device; export a JSON backup in Settings before switching devices.</p>
+            <p className="text-gray-400">기록은 서버로 보내지 않고 클라우드 동기화도 하지 않습니다. iPhone 기기 백업(iCloud 백업·Finder 백업)에서 새 기기를 복원하면 기록도 함께 옮겨집니다. Pro(평생 이용권)의 JSON 백업으로 파일을 직접 저장해 옮길 수도 있습니다. 기기 백업도 JSON 백업도 없이 앱을 삭제하면 기록은 복구할 수 없습니다. / Records are never sent to a server or synced to a cloud. Restoring a new iPhone from a device backup (iCloud Backup or Finder) brings them along; Pro also offers a JSON backup file you can move yourself. Deleting the app without either backup erases the records.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">구매 복원 · Restore Purchases</h2>
-            <p className="text-gray-400">기기 변경 또는 재설치 후 설정(Settings) 화면의 &ldquo;구매 복원(Restore Purchases)&rdquo; 버튼을 누르면 평생 이용권이 복원됩니다.</p>
+            <p className="text-gray-400">기기 변경 또는 재설치 후 설정(Settings) 화면의 &ldquo;구매 복원(Restore Purchases)&rdquo; 버튼을 누르면 평생 이용권이 복원됩니다. 복원할 구매 내역이 없거나 복원에 실패하면 같은 화면에 이유가 표시됩니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">의료 안내 · Medical Notice</h2>
