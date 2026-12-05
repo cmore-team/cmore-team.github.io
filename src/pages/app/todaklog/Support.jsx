@@ -36,7 +36,7 @@ export default function TodaklogSupport() {
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">구매 복원 · Restore Purchases</h2>
-            <p className="text-gray-400">기기 변경 또는 재설치 후 설정(Settings)의 &ldquo;구매 복원(Restore Purchases)&rdquo;을 누르면 평생 이용권이 복원됩니다.</p>
+            <p className="text-gray-400">기기 변경 또는 재설치 후 설정(Settings)의 &ldquo;구매 복원(Restore Purchases)&rdquo;을 누르면 평생 이용권이 복원됩니다. / After reinstalling or switching devices, tap Restore Purchases in Settings to restore the lifetime unlock.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">의료 안내 · Medical Notice</h2>

@@ -36,7 +36,7 @@ export default function TodaklogPrivacy() {
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">익명 사용 통계 (동의 시에만)</h2>
-            <p className="text-gray-400">첫 화면 안내에서 &ldquo;보내기&rdquo;를 누르거나 설정의 &ldquo;익명 사용 통계 보내기&rdquo;를 켠 경우에만 CMORE 자체 통계 서버(<code className="text-gray-200">telemetry.cmore.dev</code>)로 앱 실행, 결제 화면 열기, 익명 구매·복원 결과(영수증·거래 ID·Apple ID 제외), 기기에서 무작위로 만든 통계 ID(광고 식별자 아님), 앱·OS 버전, 기기 모델, 로캘만 보냅니다. 외부 분석 SDK는 없고 접속 IP 주소는 저장하지 않습니다. 설정에서 끄면 즉시 전송을 멈추고 통계 ID를 지웁니다.</p>
+            <p className="text-gray-400">첫 화면 안내에서 &ldquo;보내기&rdquo;를 누르거나 설정의 &ldquo;익명 사용 통계 보내기&rdquo;를 켠 경우에만 CMORE 자체 통계 서버(<code className="text-gray-200">telemetry.cmore.dev</code>)로 다음 익명 이벤트만 보냅니다: 첫 실행·앱 실행, 결제 화면 열기(어느 화면에서 열었는지), 익명 구매·복원 결과(영수증·거래 ID·Apple ID 제외), PDF·CSV·JSON 내보내기(파일 형식만). 각 이벤트에는 기기에서 무작위로 만든 통계 ID(광고 식별자 아님), 앱·OS 버전, 기기 모델, 로캘만 붙습니다. 외부 분석 SDK는 없고 접속 IP 주소는 저장하지 않습니다. 설정에서 끄면 즉시 전송을 멈추고 통계 ID를 지웁니다.</p>
             <p className="text-gray-400 mt-3"><strong className="text-white">절대 보내지 않는 것</strong> — 수유·수면·기저귀 기록과 아기 프로필은 어떤 경우에도 전송되지 않습니다.</p>
           </section>
           <section>
@@ -46,7 +46,7 @@ export default function TodaklogPrivacy() {
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">Privacy Policy (English)</h2>
             <p className="text-gray-400">TodakLog is an offline newborn feeding, sleep and diaper log. Records and the baby profile are stored only on your device; there are no accounts, ads or third-party tracking SDKs, and records are never sent to a server or synced to a cloud service. They can be included in the device backups you enable (iCloud Backup or a Finder backup), which Apple protects and the developer cannot access. The 7-day PDF/CSV summary and JSON backup leave the device only when you choose a destination in the share sheet.</p>
-            <p className="text-gray-400 mt-3">Optional anonymous usage statistics are sent to CMORE&apos;s own server (telemetry.cmore.dev) only after you opt in: app launch, paywall open, anonymous purchase/restore outcome, a random statistics ID (not an advertising identifier), app/OS version, device model and locale. Care records and the baby profile are never sent. Purchases are processed by Apple.</p>
+            <p className="text-gray-400 mt-3">Optional anonymous usage statistics are sent to CMORE&apos;s own server (telemetry.cmore.dev) only after you opt in, and only these anonymous events: first launch and app launch, paywall opened (and from which screen), anonymous purchase/restore outcome, and PDF/CSV/JSON export (file format only). Each carries only a random statistics ID (not an advertising identifier), app/OS version, device model and locale. Care records and the baby profile are never sent. Purchases are processed by Apple.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">문의 · Contact</h2>
