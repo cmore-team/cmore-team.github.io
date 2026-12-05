@@ -135,6 +135,8 @@ import TracepanePrivacy from './pages/app/tracepane/Privacy'
 import TracepaneSupport from './pages/app/tracepane/Support'
 import ModutilePrivacy from './pages/app/modutile/Privacy'
 import ModutileSupport from './pages/app/modutile/Support'
+import LunediaryPrivacy from './pages/app/lunediary/Privacy'
+import LunediarySupport from './pages/app/lunediary/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -280,6 +282,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/tracepane/support" element={<TracepaneSupport />} />
         <Route path="/app/modutile/privacy" element={<ModutilePrivacy />} />
         <Route path="/app/modutile/support" element={<ModutileSupport />} />
+        <Route path="/app/lunediary/privacy" element={<LunediaryPrivacy />} />
+        <Route path="/app/lunediary/support" element={<LunediarySupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />

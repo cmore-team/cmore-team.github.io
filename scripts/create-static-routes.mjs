@@ -139,6 +139,8 @@ const routes = [
   'app/tracepane/support',
   'app/modutile/privacy',
   'app/modutile/support',
+  'app/lunediary/privacy',
+  'app/lunediary/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',
