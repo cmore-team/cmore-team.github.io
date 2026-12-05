@@ -31,7 +31,7 @@ export default function LunediaryPrivacy() {
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">건강 기록 (기기에만 저장)</h2>
-            <p className="text-gray-400">기록은 iOS 기기의 앱 저장 공간에만 보관되며 개발자는 열람할 수 없습니다. 앱을 삭제하면 기록도 함께 삭제됩니다. HealthKit·iCloud와 연동하지 않습니다.</p>
+            <p className="text-gray-400">기록과 잠금 PIN(솔트를 더한 SHA-256 해시)은 이 기기의 앱 저장 공간에만 보관되며 개발자는 열람할 수 없습니다. 이 파일은 iCloud 백업과 컴퓨터(Finder) 기기 백업에서 제외되므로 기기 백업으로 다른 기기에 옮겨지지 않고, 앱을 삭제하면 기록도 함께 삭제됩니다. HealthKit·iCloud와 연동하지 않습니다.</p>
             <p className="text-gray-400 mt-3">A4 진료용 PDF, CSV, JSON 백업, 파트너 공유 카드(PNG)는 사용자가 공유 버튼을 눌러 직접 보낼 곳을 고를 때만 기기 밖으로 나갑니다.</p>
           </section>
           <section>
@@ -50,7 +50,7 @@ export default function LunediaryPrivacy() {
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">Privacy Policy (English)</h2>
-            <p className="text-gray-400">LuneDiary is an offline period and ovulation diary. Period dates, symptoms, moods, basal body temperature, notes and predictions are stored only on your device; there are no accounts, ads, or third-party tracking SDKs, and no HealthKit or iCloud sync. PDF, CSV, JSON backup and partner-card exports leave the device only when you share them. Face ID / passcode lock and reminders run locally.</p>
+            <p className="text-gray-400">LuneDiary is an offline period and ovulation diary. Period dates, symptoms, moods, basal body temperature, notes and predictions are stored only on your device; there are no accounts, ads, or third-party tracking SDKs, and no HealthKit or iCloud sync. Records and the salted, hashed lock PIN are excluded from iCloud and computer device backups, so they never travel with a device backup and are deleted when you delete the app. PDF, CSV, JSON backup and partner-card exports leave the device only when you share them. Face ID / passcode lock and reminders run locally.</p>
             <p className="text-gray-400 mt-3">Optional anonymous usage statistics are sent to CMORE&apos;s own server (telemetry.cmore.dev) only after you opt in: app launch, paywall open, anonymous purchase/restore outcome, a random statistics ID (not an advertising identifier), app/OS version, device model and locale. Health records are never sent. Turning the setting off stops sending and deletes the ID. Purchases are processed by Apple.</p>
           </section>
           <section>
