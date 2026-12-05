@@ -145,6 +145,8 @@ const routes = [
   'app/evenfare/support',
   'app/todaklog/privacy',
   'app/todaklog/support',
+  'app/jasocount/privacy',
+  'app/jasocount/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',

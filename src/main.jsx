@@ -141,6 +141,8 @@ import EvenfarePrivacy from './pages/app/evenfare/Privacy'
 import EvenfareSupport from './pages/app/evenfare/Support'
 import TodaklogPrivacy from './pages/app/todaklog/Privacy'
 import TodaklogSupport from './pages/app/todaklog/Support'
+import JasocountPrivacy from './pages/app/jasocount/Privacy'
+import JasocountSupport from './pages/app/jasocount/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -292,6 +294,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/evenfare/support" element={<EvenfareSupport />} />
         <Route path="/app/todaklog/privacy" element={<TodaklogPrivacy />} />
         <Route path="/app/todaklog/support" element={<TodaklogSupport />} />
+        <Route path="/app/jasocount/privacy" element={<JasocountPrivacy />} />
+        <Route path="/app/jasocount/support" element={<JasocountSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
