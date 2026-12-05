@@ -50,7 +50,7 @@ export default function IdphotoPrivacy() {
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">얼굴 데이터를 저장하지 않습니다</h2>
           <p className="text-gray-400">얼굴 인식은 사진 한 장에서 정수리·턱·눈의 위치를 재기 위해서만 사용되며, 그 결과는 화면에 규격 사진을 만드는 동안에만 메모리에 존재합니다. 얼굴 특징이나 생체 정보를 파일로 저장하거나 다른 사진과 대조하지 않고, 신원을 식별하는 용도로 사용하지 않습니다.</p>
-          <p className="text-gray-400">사용자가 직접 임시 보관한 사진(최대 3장)을 제외하면, 앱을 닫을 때 불러온 사진과 측정값은 메모리에서 사라집니다. 앱은 사진 라이브러리를 뒤지지 않고, 사용자가 고른 사진 한 장만 받습니다.</p>
+          <p className="text-gray-400">얼굴 측정값은 어떤 경우에도 파일로 저장되지 않으며, 앱을 닫으면 메모리에서 사라집니다. 불러온 사진도 함께 사라지고, 사용자가 직접 임시 보관한 원본 사진(최대 3장)만 아래 설명대로 기기에 남습니다. 앱은 사진 라이브러리를 뒤지지 않고, 사용자가 고른 사진 한 장만 받습니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">기기 권한</h2>
