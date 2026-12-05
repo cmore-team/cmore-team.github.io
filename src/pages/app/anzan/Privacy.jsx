@@ -48,8 +48,9 @@ export default function AnzanPrivacy() {
                   and reminder settings are stored locally on your device, not uploaded as a database
                   or cloud backup. Selected usage and result summaries are sent for analytics as
                   described below; this does not mean that all information about your practice stays local.
-                  If you are signed in to Game Center, the score of each completed 90-second sprint is also
-                  submitted to the app&apos;s Game Center leaderboard, as described under Third-Party Services.
+                  If you are signed in to Game Center, the score of each completed 90-second sprint with at
+                  least one answer is also submitted to the app&apos;s Game Center leaderboard, which other Game
+                  Center players can see, as described under Third-Party Services.
                 </p>
               </div>
               <div className="p-4 rounded-xl border border-white/10 bg-white/5">
@@ -66,7 +67,7 @@ export default function AnzanPrivacy() {
                 <p className="text-sm">
                   If you choose an in-app purchase, the purchase is handled by Apple StoreKit. CMORE
                   does not receive or store your payment card information through the app. Separately,
-                  we send purchase-start, pending, cancellation, failure and successful-purchase events
+                  only if you have turned on analytics (see Your Choices), we send purchase-start, pending, cancellation, failure and successful-purchase events
                   with the selected product identifier, and restore-start, restore-success, restore-not-found
                   and restore-failure events, to TelemetryDeck to understand the purchase flow. Failure events
                   carry a short reason code (for example, network or cancelled), never error text.
@@ -76,8 +77,10 @@ export default function AnzanPrivacy() {
               <div className="p-4 rounded-xl border border-white/10 bg-white/5">
                 <h3 className="text-white font-medium mb-2">iOS Usage Analytics</h3>
                 <p className="text-sm">
-                  Our own HTTPS client sends events to TelemetryDeck to help us understand and improve
-                  app use, training and purchases. Events include app launches and the first launch,
+                  Only after you opt in on the Home card or in Settings, our own HTTPS client sends events
+                  to TelemetryDeck to help us understand and improve app use, training and purchases.
+                  Nothing is sent before you opt in; the first-launch event is sent once, when you first
+                  opt in. Events include app launches and the first launch,
                   the first solved problem and each mode&apos;s first completion, training starts,
                   completions and exits, progress and level-report views, mental-math-age test actions,
                   daily puzzle completions, Today card taps, paywall views, reminder interactions and
@@ -153,12 +156,13 @@ export default function AnzanPrivacy() {
               <div className="flex items-start gap-3">
                 <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-gray-500 shrink-0" />
                 <p className="text-sm">
-                  <strong className="text-white">Apple Game Center</strong> (90-second sprint leaderboard, iOS) &mdash;
-                  after you finish an eligible 90-second sprint, the app asks iOS to sign you in to Game
-                  Center. If you are signed in, that sprint&apos;s score is submitted to the app&apos;s Game Center
-                  leaderboard with your Game Center player profile, and leaderboard entries can be visible to
-                  other Game Center players. Game Center is operated by Apple; you can sign out in iOS
-                  Settings. See the{' '}
+                  <strong className="text-white">Apple Game Center</strong> (90-second sprint leaderboard on iPhone, iPad and Mac) &mdash;
+                  after you complete a 90-second sprint with at least one answer, the app checks whether you
+                  are signed in to Game Center on your device. If you are, that sprint&apos;s score is submitted
+                  to the app&apos;s global Game Center leaderboard with your Game Center player profile, where other
+                  Game Center players can see it. If you are not, no score is submitted, and Game Center&apos;s own
+                  sign-in screen appears only if you open the Game Center entry in Records. Game Center is
+                  operated by Apple; you can sign out in your device&apos;s Settings. See the{' '}
                   <a
                     href="https://www.apple.com/legal/privacy/"
                     target="_blank"

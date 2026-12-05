@@ -71,8 +71,10 @@ export default function AnzanSupport() {
                 <h3 className="text-white font-medium mb-2">Privacy</h3>
                 <p className="text-sm">
                   Anzan does not require an account and stores practice progress on your device.
-                  Usage analytics is sent only if you opt in, and 90-second sprint scores go to Game
-                  Center only while you are signed in to it. Read the full privacy policy for details.
+                  Usage analytics, including purchase and restore events, is sent only if you opt in. If
+                  you are signed in to Game Center, scores from completed 90-second sprints are posted to
+                  a leaderboard that other Game Center players can see. Read the full privacy policy for
+                  details.
                 </p>
               </div>
             </div>
