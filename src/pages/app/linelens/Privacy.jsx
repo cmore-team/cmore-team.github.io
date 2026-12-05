@@ -40,11 +40,11 @@ export default function LinelensPrivacy() {
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">3. 데이터 보관 및 삭제</h2>
-            <p className="text-gray-400">대본은 이 기기의 앱 저장 공간에만 보관되며 서버로 보내지 않고 클라우드 동기화도 하지 않습니다. 다만 사용자가 켜 둔 iPhone 기기 백업(iCloud 백업 또는 Finder 백업)에는 다른 앱 데이터처럼 포함될 수 있습니다. 촬영된 영상은 사용자 사진 앱에만 저장됩니다. 앱에서 대본을 삭제하면 해당 대본이, 앱을 삭제하면 이 기기의 대본 데이터가 삭제됩니다.</p>
+            <p className="text-gray-400">대본은 이 기기의 앱 저장 공간에만 보관되며 서버로 보내지 않고 클라우드 동기화도 하지 않습니다. 다만 사용자가 켜 둔 iPhone 기기 백업(iCloud 백업 또는 Finder 백업)에는 다른 앱 데이터처럼 포함될 수 있습니다. 촬영된 영상은 사용자 사진 앱에만 저장됩니다. 앱에서 대본을 삭제하면 해당 대본이, 앱을 삭제하면 이 기기의 대본 데이터가 삭제됩니다. 업데이트 등으로 앱이 읽지 못하게 된 대본 데이터는 잃지 않도록 목록에 표시되지 않은 채 같은 앱 저장 공간에 그대로 보관되며, 이후 버전에서 읽을 수 있게 되면 대본 목록으로 돌아오고 앱을 삭제하면 함께 삭제됩니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">4. Privacy Policy (English Summary)</h2>
-            <p className="text-gray-400">LineLens collects zero personal data, video, audio, or scripts. Camera and microphone permissions are used solely on-device for video recording (including its audio) and local voice-activity pacing. Scripts stay in the app's storage on this device and are never sent to a server or synced to a cloud, though they can be included in the device backups you enable (iCloud Backup or a Finder backup). Recorded videos are saved directly to your Photos library. In-app purchases are processed exclusively by Apple StoreKit.</p>
+            <p className="text-gray-400">LineLens collects zero personal data, video, audio, or scripts. Camera and microphone permissions are used solely on-device for video recording (including its audio) and local voice-activity pacing. Scripts stay in the app's storage on this device and are never sent to a server or synced to a cloud, though they can be included in the device backups you enable (iCloud Backup or a Finder backup). Script data the app can no longer read after an update is kept, unlisted, in the same app storage until a later version can read it again, and is deleted when you delete the app. Recorded videos are saved directly to your Photos library. In-app purchases are processed exclusively by Apple StoreKit.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">5. 문의 · Contact</h2>
