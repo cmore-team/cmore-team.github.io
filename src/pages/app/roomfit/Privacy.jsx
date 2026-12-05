@@ -25,17 +25,17 @@ export default function RoomfitPrivacy() {
           <span className="inline-block px-3 py-1 text-xs font-medium tracking-wider text-gray-400 border border-white/20 rounded-full">RoomFit</span>
         </div>
         <h1 className="text-3xl md:text-4xl font-bold mb-2">개인정보 처리방침</h1>
-        <p className="text-gray-500 text-sm mb-12">시행일: 2026년 11월 (1.0.2 선택형 익명 사용 통계 반영)</p>
+        <p className="text-gray-500 text-sm mb-12">시행일: 2026년 12월 (1.1.2 파일 앱 표시와 네트워크 범위 명확화)</p>
 
         <div className="space-y-8 text-gray-300 leading-relaxed">
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">한 줄 요약</h2>
-            <p className="text-gray-400">RoomFit(새집 가구 배치)은 계정과 서버가 없고, 방 스캔·도면·가구 배치·메모는 모두 사용자의 기기 안에만 저장됩니다. 1.0.2부터 사용자가 직접 동의한 경우에만 익명 사용 통계(PostHog)를 보냅니다.</p>
+            <p className="text-gray-400">RoomFit(새집 가구 배치)은 회원가입이 없고 방 데이터를 저장하는 개발자 서버도 없으며, 방 스캔·도면·가구 배치·메모는 사용자의 기기에 저장됩니다(사용자가 켜 둔 iOS 기기 백업에는 함께 담길 수 있습니다). 1.0.2부터 사용자가 직접 동의한 경우에만 익명 사용 통계(PostHog)를 보냅니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">수집하지 않는 정보</h2>
             <p className="text-gray-400">이 앱은 이름, 이메일, 연락처, 위치, 광고 식별자, 방 도면·치수, 사진·스캔 파일, 방 이름·메모를 수집하거나 외부로 전송하지 않습니다.</p>
-            <p className="text-gray-400">광고 SDK와 크래시 리포팅 SDK를 사용하지 않고 사용자를 추적하지 않습니다. 아래 익명 사용 통계에 동의하지 않으면 어떠한 네트워크 요청도 하지 않으며, 오프라인에서도 모든 기능이 동작합니다.</p>
+            <p className="text-gray-400">광고 SDK와 크래시 리포팅 SDK를 사용하지 않고 사용자를 추적하지 않습니다. 아래 익명 사용 통계에 동의하지 않으면 개발자 서버나 통계 서비스로는 아무것도 보내지 않습니다. 이 경우 앱이 네트워크를 쓰는 것은 Apple App Store와의 가격 확인·구매·구매 복원, 그리고 기기 안 인식을 지원하지 않는 기기에서의 Apple 음성 인식(아래 마이크 항목)뿐이며, 도면 만들기와 가구 배치는 오프라인에서도 동작합니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">익명 사용 통계 (PostHog, 동의 시에만)</h2>
@@ -55,7 +55,7 @@ export default function RoomfitPrivacy() {
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">기기에 저장되는 정보</h2>
-            <p className="text-gray-400">사용자가 만든 방의 이름, 치수, 스캔 파일, 가구 배치, 저장한 배치 안, 메모만 기기의 앱 저장 공간(문서 폴더)에 보관됩니다. 앱을 삭제하면 이 데이터도 함께 삭제되며, 개발자는 이를 확인하거나 복구할 수 없습니다. 공유를 누르면 사용자가 고른 앱으로 도면 이미지나 PDF가 전달되며, 이는 사용자가 직접 선택한 경우에만 일어납니다.</p>
+            <p className="text-gray-400">사용자가 만든 방의 이름, 치수, 스캔 파일, 가구 배치, 저장한 배치 안, 메모만 기기의 앱 저장 공간(문서 폴더)에 보관됩니다. 이 문서 폴더는 iPhone의 파일 앱에서 RoomFit 폴더로 보이므로, 기기를 쓰는 사람은 파일 앱에서 방 데이터(방 이름·메모가 담긴 도면 파일과 3D 스캔 파일)를 열거나 다른 앱으로 복사하거나 삭제할 수 있습니다. 파일 앱에서 방 파일을 지우거나 고치면 그 방이 앱 목록에서 빠질 수 있습니다. 이 폴더는 백업 제외 처리를 하지 않으므로, iOS 기기 백업(iCloud 백업 포함)을 켜 두면 사용자의 백업에도 함께 담깁니다. 앱을 삭제하면 기기에 있는 이 데이터도 함께 삭제되며(사용자의 백업에 남은 사본은 제외), 개발자는 이를 확인하거나 복구할 수 없습니다. 공유를 누르면 사용자가 고른 앱으로 도면 이미지나 PDF가 전달되며, 이는 사용자가 직접 선택한 경우에만 일어납니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">결제</h2>
@@ -63,7 +63,7 @@ export default function RoomfitPrivacy() {
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">아동의 개인정보</h2>
-            <p className="text-gray-400">이 앱은 개인정보를 수집하지 않으므로 아동의 개인정보 역시 수집하지 않습니다.</p>
+            <p className="text-gray-400">이 앱은 사용자가 동의한 경우의 익명 사용 통계(위 항목) 외에는 어떤 정보도 수집하지 않으며, 아동을 포함해 누구의 이름·연락처 같은 개인정보도 수집하지 않습니다.</p>
           </section>
           <section>
             <h2 className="text-xl font-semibold text-white mb-3">변경과 문의</h2>
