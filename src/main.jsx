@@ -137,6 +137,10 @@ import ModutilePrivacy from './pages/app/modutile/Privacy'
 import ModutileSupport from './pages/app/modutile/Support'
 import LunediaryPrivacy from './pages/app/lunediary/Privacy'
 import LunediarySupport from './pages/app/lunediary/Support'
+import EvenfarePrivacy from './pages/app/evenfare/Privacy'
+import EvenfareSupport from './pages/app/evenfare/Support'
+import TodaklogPrivacy from './pages/app/todaklog/Privacy'
+import TodaklogSupport from './pages/app/todaklog/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -284,6 +288,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/modutile/support" element={<ModutileSupport />} />
         <Route path="/app/lunediary/privacy" element={<LunediaryPrivacy />} />
         <Route path="/app/lunediary/support" element={<LunediarySupport />} />
+        <Route path="/app/evenfare/privacy" element={<EvenfarePrivacy />} />
+        <Route path="/app/evenfare/support" element={<EvenfareSupport />} />
+        <Route path="/app/todaklog/privacy" element={<TodaklogPrivacy />} />
+        <Route path="/app/todaklog/support" element={<TodaklogSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
