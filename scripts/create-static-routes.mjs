@@ -147,6 +147,8 @@ const routes = [
   'app/todaklog/support',
   'app/jasocount/privacy',
   'app/jasocount/support',
+  'app/starmap/privacy',
+  'app/starmap/support',
   'app/resumesheet/privacy',
   'app/resumesheet/support',
   'app/badasseugi/privacy',
