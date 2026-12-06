@@ -153,6 +153,8 @@ const routes = [
   'app/resumesheet/support',
   'app/badasseugi/privacy',
   'app/badasseugi/support',
+  'app/zipopen/privacy',
+  'app/zipopen/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',
