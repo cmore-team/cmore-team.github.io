@@ -155,6 +155,10 @@ import ZipopenPrivacy from './pages/app/zipopen/Privacy'
 import ZipopenSupport from './pages/app/zipopen/Support'
 import HarukanjiPrivacy from './pages/app/harukanji/Privacy'
 import HarukanjiSupport from './pages/app/harukanji/Support'
+import Glowup75Privacy from './pages/app/glowup75/Privacy'
+import Glowup75Support from './pages/app/glowup75/Support'
+import HairprintPrivacy from './pages/app/hairprint/Privacy'
+import HairprintSupport from './pages/app/hairprint/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -320,6 +324,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/zipopen/support" element={<ZipopenSupport />} />
         <Route path="/app/harukanji/privacy" element={<HarukanjiPrivacy />} />
         <Route path="/app/harukanji/support" element={<HarukanjiSupport />} />
+        <Route path="/app/glowup75/privacy" element={<Glowup75Privacy />} />
+        <Route path="/app/glowup75/support" element={<Glowup75Support />} />
+        <Route path="/app/hairprint/privacy" element={<HairprintPrivacy />} />
+        <Route path="/app/hairprint/support" element={<HairprintSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
