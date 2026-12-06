@@ -155,6 +155,8 @@ const routes = [
   'app/badasseugi/support',
   'app/zipopen/privacy',
   'app/zipopen/support',
+  'app/harukanji/privacy',
+  'app/harukanji/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',
