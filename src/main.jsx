@@ -159,6 +159,8 @@ import Glowup75Privacy from './pages/app/glowup75/Privacy'
 import Glowup75Support from './pages/app/glowup75/Support'
 import HairprintPrivacy from './pages/app/hairprint/Privacy'
 import HairprintSupport from './pages/app/hairprint/Support'
+import ChatbookPrivacy from './pages/app/chatbook/Privacy'
+import ChatbookSupport from './pages/app/chatbook/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -328,6 +330,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/glowup75/support" element={<Glowup75Support />} />
         <Route path="/app/hairprint/privacy" element={<HairprintPrivacy />} />
         <Route path="/app/hairprint/support" element={<HairprintSupport />} />
+        <Route path="/app/chatbook/privacy" element={<ChatbookPrivacy />} />
+        <Route path="/app/chatbook/support" element={<ChatbookSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
