@@ -143,6 +143,10 @@ import TodaklogPrivacy from './pages/app/todaklog/Privacy'
 import TodaklogSupport from './pages/app/todaklog/Support'
 import JasocountPrivacy from './pages/app/jasocount/Privacy'
 import JasocountSupport from './pages/app/jasocount/Support'
+import ResumesheetPrivacy from './pages/app/resumesheet/Privacy'
+import ResumesheetSupport from './pages/app/resumesheet/Support'
+import BadasseugiPrivacy from './pages/app/badasseugi/Privacy'
+import BadasseugiSupport from './pages/app/badasseugi/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -296,6 +300,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/todaklog/support" element={<TodaklogSupport />} />
         <Route path="/app/jasocount/privacy" element={<JasocountPrivacy />} />
         <Route path="/app/jasocount/support" element={<JasocountSupport />} />
+        <Route path="/app/resumesheet/privacy" element={<ResumesheetPrivacy />} />
+        <Route path="/app/resumesheet/support" element={<ResumesheetSupport />} />
+        <Route path="/app/badasseugi/privacy" element={<BadasseugiPrivacy />} />
+        <Route path="/app/badasseugi/support" element={<BadasseugiSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
