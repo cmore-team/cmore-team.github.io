@@ -143,6 +143,8 @@ import TodaklogPrivacy from './pages/app/todaklog/Privacy'
 import TodaklogSupport from './pages/app/todaklog/Support'
 import JasocountPrivacy from './pages/app/jasocount/Privacy'
 import JasocountSupport from './pages/app/jasocount/Support'
+import HarutimesPrivacy from './pages/app/harutimes/Privacy'
+import HarutimesSupport from './pages/app/harutimes/Support'
 import StarmapPrivacy from './pages/app/starmap/Privacy'
 import StarmapSupport from './pages/app/starmap/Support'
 import ResumesheetPrivacy from './pages/app/resumesheet/Privacy'
@@ -306,6 +308,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/todaklog/support" element={<TodaklogSupport />} />
         <Route path="/app/jasocount/privacy" element={<JasocountPrivacy />} />
         <Route path="/app/jasocount/support" element={<JasocountSupport />} />
+        <Route path="/app/harutimes/privacy" element={<HarutimesPrivacy />} />
+        <Route path="/app/harutimes/support" element={<HarutimesSupport />} />
         <Route path="/app/starmap/privacy" element={<StarmapPrivacy />} />
         <Route path="/app/starmap/support" element={<StarmapSupport />} />
         <Route path="/app/resumesheet/privacy" element={<ResumesheetPrivacy />} />
