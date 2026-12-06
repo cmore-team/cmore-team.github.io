@@ -149,6 +149,8 @@ import ResumesheetPrivacy from './pages/app/resumesheet/Privacy'
 import ResumesheetSupport from './pages/app/resumesheet/Support'
 import BadasseugiPrivacy from './pages/app/badasseugi/Privacy'
 import BadasseugiSupport from './pages/app/badasseugi/Support'
+import ZipopenPrivacy from './pages/app/zipopen/Privacy'
+import ZipopenSupport from './pages/app/zipopen/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -308,6 +310,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/resumesheet/support" element={<ResumesheetSupport />} />
         <Route path="/app/badasseugi/privacy" element={<BadasseugiPrivacy />} />
         <Route path="/app/badasseugi/support" element={<BadasseugiSupport />} />
+        <Route path="/app/zipopen/privacy" element={<ZipopenPrivacy />} />
+        <Route path="/app/zipopen/support" element={<ZipopenSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
