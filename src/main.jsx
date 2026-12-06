@@ -143,6 +143,8 @@ import TodaklogPrivacy from './pages/app/todaklog/Privacy'
 import TodaklogSupport from './pages/app/todaklog/Support'
 import JasocountPrivacy from './pages/app/jasocount/Privacy'
 import JasocountSupport from './pages/app/jasocount/Support'
+import StarmapPrivacy from './pages/app/starmap/Privacy'
+import StarmapSupport from './pages/app/starmap/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -296,6 +298,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/todaklog/support" element={<TodaklogSupport />} />
         <Route path="/app/jasocount/privacy" element={<JasocountPrivacy />} />
         <Route path="/app/jasocount/support" element={<JasocountSupport />} />
+        <Route path="/app/starmap/privacy" element={<StarmapPrivacy />} />
+        <Route path="/app/starmap/support" element={<StarmapSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
