@@ -163,6 +163,8 @@ const routes = [
   'app/glowup75/support',
   'app/hairprint/privacy',
   'app/hairprint/support',
+  'app/chatbook/privacy',
+  'app/chatbook/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',
