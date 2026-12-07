@@ -161,6 +161,12 @@ import HairprintPrivacy from './pages/app/hairprint/Privacy'
 import HairprintSupport from './pages/app/hairprint/Support'
 import ChatbookPrivacy from './pages/app/chatbook/Privacy'
 import ChatbookSupport from './pages/app/chatbook/Support'
+import OdologPrivacy from './pages/app/odolog/Privacy'
+import OdologSupport from './pages/app/odolog/Support'
+import SwingframePrivacy from './pages/app/swingframe/Privacy'
+import SwingframeSupport from './pages/app/swingframe/Support'
+import SolifeltPrivacy from './pages/app/solifelt/Privacy'
+import SolifeltSupport from './pages/app/solifelt/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -332,6 +338,12 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/hairprint/support" element={<HairprintSupport />} />
         <Route path="/app/chatbook/privacy" element={<ChatbookPrivacy />} />
         <Route path="/app/chatbook/support" element={<ChatbookSupport />} />
+        <Route path="/app/odolog/privacy" element={<OdologPrivacy />} />
+        <Route path="/app/odolog/support" element={<OdologSupport />} />
+        <Route path="/app/swingframe/privacy" element={<SwingframePrivacy />} />
+        <Route path="/app/swingframe/support" element={<SwingframeSupport />} />
+        <Route path="/app/solifelt/privacy" element={<SolifeltPrivacy />} />
+        <Route path="/app/solifelt/support" element={<SolifeltSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
