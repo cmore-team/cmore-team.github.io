@@ -170,6 +170,10 @@ import SolifeltSupport from './pages/app/solifelt/Support'
 import HaruHangulPage from './pages/app/haruhangul/HaruHangulPage'
 import HaruhangulPrivacy from './pages/app/haruhangul/Privacy'
 import HaruhangulSupport from './pages/app/haruhangul/Support'
+import PdfpackPrivacy from './pages/app/pdfpack/Privacy'
+import PdfpackSupport from './pages/app/pdfpack/Support'
+import NuihakoPrivacy from './pages/app/nuihako/Privacy'
+import NuihakoSupport from './pages/app/nuihako/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -350,6 +354,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/haruhangul" element={<HaruHangulPage />} />
         <Route path="/app/haruhangul/privacy" element={<HaruhangulPrivacy />} />
         <Route path="/app/haruhangul/support" element={<HaruhangulSupport />} />
+        <Route path="/app/pdfpack/privacy" element={<PdfpackPrivacy />} />
+        <Route path="/app/pdfpack/support" element={<PdfpackSupport />} />
+        <Route path="/app/nuihako/privacy" element={<NuihakoPrivacy />} />
+        <Route path="/app/nuihako/support" element={<NuihakoSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
