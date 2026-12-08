@@ -167,6 +167,9 @@ import SwingframePrivacy from './pages/app/swingframe/Privacy'
 import SwingframeSupport from './pages/app/swingframe/Support'
 import SolifeltPrivacy from './pages/app/solifelt/Privacy'
 import SolifeltSupport from './pages/app/solifelt/Support'
+import HaruHangulPage from './pages/app/haruhangul/HaruHangulPage'
+import HaruhangulPrivacy from './pages/app/haruhangul/Privacy'
+import HaruhangulSupport from './pages/app/haruhangul/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -344,6 +347,9 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/swingframe/support" element={<SwingframeSupport />} />
         <Route path="/app/solifelt/privacy" element={<SolifeltPrivacy />} />
         <Route path="/app/solifelt/support" element={<SolifeltSupport />} />
+        <Route path="/app/haruhangul" element={<HaruHangulPage />} />
+        <Route path="/app/haruhangul/privacy" element={<HaruhangulPrivacy />} />
+        <Route path="/app/haruhangul/support" element={<HaruhangulSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
