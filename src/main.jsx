@@ -358,6 +358,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/pdfpack/support" element={<PdfpackSupport />} />
         <Route path="/app/nuihako/privacy" element={<NuihakoPrivacy />} />
         <Route path="/app/nuihako/support" element={<NuihakoSupport />} />
+        <Route path="/app/vidslim/privacy" element={<VidslimPrivacy />} />
+        <Route path="/app/vidslim/support" element={<VidslimSupport />} />
+        <Route path="/app/rollmeter/privacy" element={<RollmeterPrivacy />} />
+        <Route path="/app/rollmeter/support" element={<RollmeterSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
