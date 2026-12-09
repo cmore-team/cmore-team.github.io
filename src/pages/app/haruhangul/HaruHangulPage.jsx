@@ -28,15 +28,15 @@ const FEATURES = [
 
 export default function HaruHangulPage() {
   return (
-    <div className="min-h-screen overflow-x-hidden bg-[#0A0D16] text-white">
+    <div className="min-h-screen bg-[#0A0D16] text-white [overflow-wrap:anywhere] [&_p]:[text-wrap:pretty]">
       <nav className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#0A0D16]/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-          <Link to="/" className="flex items-center" aria-label="CMORE home">
+          <Link to="/" className="flex min-h-11 items-center" aria-label="CMORE home">
             <img src={logoWhite} alt="CMORE" className="h-6" />
           </Link>
           <Link
             to="/"
-            className="flex items-center gap-2 text-sm text-white/60 transition-colors hover:text-white"
+            className="flex min-h-11 items-center gap-2 text-[15px] text-white/60 transition-colors hover:text-white"
           >
             <ArrowLeft className="h-4 w-4" />
             Home
@@ -53,10 +53,10 @@ export default function HaruHangulPage() {
               className="h-16 w-16 rounded-[24%] shadow-xl shadow-black/40"
             />
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.26em] text-[#2DD4BF]">
+              <p className="text-[15px] font-semibold text-[#2DD4BF]">
                 Daily Korean Hangul Training
               </p>
-              <p className="mt-1 text-sm text-white/60">iPhone, iPad, Mac · 8 Languages</p>
+              <p className="mt-1 text-[15px] text-white/60">iPhone, iPad, Mac · 8 Languages</p>
             </div>
           </div>
 
@@ -66,21 +66,21 @@ export default function HaruHangulPage() {
           <p className="mt-5 max-w-2xl text-xl font-semibold text-white/90 sm:text-2xl">
             Read, build, hear, and trace Korean Hangul in 90 seconds a day — until Romanization disappears.
           </p>
-          <p className="mt-4 max-w-xl text-base leading-7 text-white/65">
-            100% on-device. Zero ads. No account walls. Master consonants, vowels, 2D syllable blocks,
+          <p className="mt-4 max-w-xl text-[17px] leading-7 text-white/65">
+            Study records stay on your device. Zero ads. No account walls. Master consonants, vowels, 2D syllable blocks,
             7 batchim endings, sound-change rules, and real Seoul street signs.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               to="/app/haruhangul/support"
-              className="rounded-full bg-[#FF5636] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#E04427]"
+              className="rounded-full bg-[#C63822] px-6 py-3 text-[17px] font-semibold text-white transition-colors hover:bg-[#AF2E1A]"
             >
               Support
             </Link>
             <Link
               to="/app/haruhangul/privacy"
-              className="rounded-full border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+              className="rounded-full border border-white/20 bg-white/5 px-6 py-3 text-[17px] font-semibold text-white transition-colors hover:bg-white/10"
             >
               Privacy Policy
             </Link>
@@ -95,7 +95,7 @@ export default function HaruHangulPage() {
             >
               <Icon className="mb-4 h-6 w-6 text-[#2DD4BF]" />
               <h2 className="text-lg font-bold text-white">{title}</h2>
-              <p className="mt-2 text-sm leading-relaxed text-white/65">{copy}</p>
+              <p className="mt-2 text-[17px] leading-relaxed text-white/65">{copy}</p>
             </div>
           ))}
         </section>
@@ -104,7 +104,7 @@ export default function HaruHangulPage() {
           <ShieldCheck className="h-6 w-6 text-[#2DD4BF] shrink-0 mt-0.5" />
           <div>
             <h2 className="font-bold text-white">Private by Default</h2>
-            <p className="mt-1 text-sm text-white/65">
+            <p className="mt-1 max-w-[64ch] text-[17px] text-white/65">
               Your streaks, 40-letter mastery map, and practice logs stay strictly on your device.
               Available in English, Korean, Japanese, Simplified Chinese, Spanish, French, German, and Portuguese.
             </p>
@@ -113,13 +113,13 @@ export default function HaruHangulPage() {
       </main>
 
       <footer className="border-t border-white/10 py-8 px-6">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 text-sm text-white/50">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 text-[15px] text-white/50">
           <span>&copy; {new Date().getFullYear()} CMORE. All rights reserved.</span>
           <div className="flex gap-6">
-            <Link to="/app/haruhangul/support" className="transition-colors hover:text-white">
+            <Link to="/app/haruhangul/support" className="inline-flex min-h-11 items-center transition-colors hover:text-white">
               Support
             </Link>
-            <Link to="/app/haruhangul/privacy" className="transition-colors hover:text-white">
+            <Link to="/app/haruhangul/privacy" className="inline-flex min-h-11 items-center transition-colors hover:text-white">
               Privacy Policy
             </Link>
           </div>
