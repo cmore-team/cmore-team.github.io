@@ -362,6 +362,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/vidslim/support" element={<VidslimSupport />} />
         <Route path="/app/rollmeter/privacy" element={<RollmeterPrivacy />} />
         <Route path="/app/rollmeter/support" element={<RollmeterSupport />} />
+        <Route path="/app/blurshield/privacy" element={<BlurshieldPrivacy />} />
+        <Route path="/app/blurshield/support" element={<BlurshieldSupport />} />
+        <Route path="/app/panshelf/privacy" element={<PanshelfPrivacy />} />
+        <Route path="/app/panshelf/support" element={<PanshelfSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
