@@ -174,6 +174,18 @@ import PdfpackPrivacy from './pages/app/pdfpack/Privacy'
 import PdfpackSupport from './pages/app/pdfpack/Support'
 import NuihakoPrivacy from './pages/app/nuihako/Privacy'
 import NuihakoSupport from './pages/app/nuihako/Support'
+import VidslimPrivacy from './pages/app/vidslim/Privacy'
+import VidslimSupport from './pages/app/vidslim/Support'
+import RollmeterPrivacy from './pages/app/rollmeter/Privacy'
+import RollmeterSupport from './pages/app/rollmeter/Support'
+import BlurshieldPrivacy from './pages/app/blurshield/Privacy'
+import BlurshieldSupport from './pages/app/blurshield/Support'
+import PanshelfPrivacy from './pages/app/panshelf/Privacy'
+import PanshelfSupport from './pages/app/panshelf/Support'
+import SeamlongPrivacy from './pages/app/seamlong/Privacy'
+import SeamlongSupport from './pages/app/seamlong/Support'
+import LeafluxPrivacy from './pages/app/leaflux/Privacy'
+import LeafluxSupport from './pages/app/leaflux/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -366,6 +378,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/blurshield/support" element={<BlurshieldSupport />} />
         <Route path="/app/panshelf/privacy" element={<PanshelfPrivacy />} />
         <Route path="/app/panshelf/support" element={<PanshelfSupport />} />
+        <Route path="/app/seamlong/privacy" element={<SeamlongPrivacy />} />
+        <Route path="/app/seamlong/support" element={<SeamlongSupport />} />
+        <Route path="/app/leaflux/privacy" element={<LeafluxPrivacy />} />
+        <Route path="/app/leaflux/support" element={<LeafluxSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
