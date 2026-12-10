@@ -190,6 +190,8 @@ const routes = [
   'app/seamlong/support',
   'app/leaflux/privacy',
   'app/leaflux/support',
+  'app/stillfast/privacy',
+  'app/stillfast/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',

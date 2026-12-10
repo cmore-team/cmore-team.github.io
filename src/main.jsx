@@ -186,6 +186,8 @@ import SeamlongPrivacy from './pages/app/seamlong/Privacy'
 import SeamlongSupport from './pages/app/seamlong/Support'
 import LeafluxPrivacy from './pages/app/leaflux/Privacy'
 import LeafluxSupport from './pages/app/leaflux/Support'
+import StillfastPrivacy from './pages/app/stillfast/Privacy'
+import StillfastSupport from './pages/app/stillfast/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -382,6 +384,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/seamlong/support" element={<SeamlongSupport />} />
         <Route path="/app/leaflux/privacy" element={<LeafluxPrivacy />} />
         <Route path="/app/leaflux/support" element={<LeafluxSupport />} />
+        <Route path="/app/stillfast/privacy" element={<StillfastPrivacy />} />
+        <Route path="/app/stillfast/support" element={<StillfastSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />
