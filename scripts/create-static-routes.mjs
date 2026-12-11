@@ -211,10 +211,20 @@ const meta = {
     description: '친구가 지뢰찾기 클래식을 클리어했어요. 너도 해볼래?',
     image: `${siteUrl}/app/minesweeper/share/og.png`,
   },
+  'app/haruhangul': {
+    title: 'HaruHangul — Master Korean Hangul in 90 Seconds a Day',
+    description: 'Read, assemble 2D syllable blocks (ㅎ+ㅏ+ㄴ→한), hear native audio, and trace all 40 Korean letters until Romanization disappears. Zero ads, 100% on-device.',
+    image: `${siteUrl}/app/haruhangul/og.png`,
+    appStoreId: '6844860173',
+  },
 }
 
-function withMeta(html, route, { title, description, image }) {
+function withMeta(html, route, { title, description, image, appStoreId }) {
   const url = `${siteUrl}/${route}/`
+  let extraTags = `<meta property="og:image" content="${image}" />\n    <meta name="twitter:image" content="${image}" />`
+  if (appStoreId) {
+    extraTags += `\n    <meta name="apple-itunes-app" content="app-id=${appStoreId}" />`
+  }
   const replaced = html
     .replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`)
     .replace(/(<meta name="description" content=")[^"]*/, `$1${description}`)
@@ -224,7 +234,7 @@ function withMeta(html, route, { title, description, image }) {
     .replace(/(<meta name="twitter:card" content=")[^"]*/, '$1summary_large_image')
     .replace(/(<meta name="twitter:title" content=")[^"]*/, `$1${title}`)
     .replace(/(<meta name="twitter:description" content=")[^"]*/, `$1${description}`)
-    .replace('<meta property="og:site_name"', `<meta property="og:image" content="${image}" />\n    <meta name="twitter:image" content="${image}" />\n    <meta property="og:site_name"`)
+    .replace('<meta property="og:site_name"', `${extraTags}\n    <meta property="og:site_name"`)
   if (!replaced.includes(image) || !replaced.includes(url)) {
     throw new Error(`Open Graph injection failed for ${route}`)
   }
