@@ -194,6 +194,8 @@ const routes = [
   'app/stillfast/support',
   'app/tallytray/privacy',
   'app/tallytray/support',
+  'app/shield/privacy',
+  'app/shield/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',
