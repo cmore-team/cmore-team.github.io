@@ -192,6 +192,8 @@ import TallytrayPrivacy from './pages/app/tallytray/Privacy'
 import TallytraySupport from './pages/app/tallytray/Support'
 import ShieldPrivacy from './pages/app/shield/Privacy'
 import ShieldSupport from './pages/app/shield/Support'
+import SpanmarkPrivacy from './pages/app/spanmark/Privacy'
+import SpanmarkSupport from './pages/app/spanmark/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -394,6 +396,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/tallytray/support" element={<TallytraySupport />} />
         <Route path="/app/shield/privacy" element={<ShieldPrivacy />} />
         <Route path="/app/shield/support" element={<ShieldSupport />} />
+        <Route path="/app/spanmark/privacy" element={<SpanmarkPrivacy />} />
+        <Route path="/app/spanmark/support" element={<SpanmarkSupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />

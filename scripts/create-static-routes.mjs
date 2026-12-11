@@ -196,6 +196,8 @@ const routes = [
   'app/tallytray/support',
   'app/shield/privacy',
   'app/shield/support',
+  'app/spanmark/privacy',
+  'app/spanmark/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',
