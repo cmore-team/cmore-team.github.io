@@ -188,6 +188,8 @@ import LeafluxPrivacy from './pages/app/leaflux/Privacy'
 import LeafluxSupport from './pages/app/leaflux/Support'
 import StillfastPrivacy from './pages/app/stillfast/Privacy'
 import StillfastSupport from './pages/app/stillfast/Support'
+import TallytrayPrivacy from './pages/app/tallytray/Privacy'
+import TallytraySupport from './pages/app/tallytray/Support'
 import AppIconGenerator from './pages/tools/AppIconGenerator'
 import QrCodeGenerator from './pages/tools/QrCodeGenerator'
 import IconResizer from './pages/tools/IconResizer'
@@ -386,6 +388,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/leaflux/support" element={<LeafluxSupport />} />
         <Route path="/app/stillfast/privacy" element={<StillfastPrivacy />} />
         <Route path="/app/stillfast/support" element={<StillfastSupport />} />
+        <Route path="/app/tallytray/privacy" element={<TallytrayPrivacy />} />
+        <Route path="/app/tallytray/support" element={<TallytraySupport />} />
         <Route path="/tools/app-icon-generator" element={<AppIconGenerator />} />
         <Route path="/tools/qr-code-generator" element={<QrCodeGenerator />} />
         <Route path="/tools/icon-resizer" element={<IconResizer />} />

@@ -192,6 +192,8 @@ const routes = [
   'app/leaflux/support',
   'app/stillfast/privacy',
   'app/stillfast/support',
+  'app/tallytray/privacy',
+  'app/tallytray/support',
   'tools/app-icon-generator',
   'tools/qr-code-generator',
   'tools/icon-resizer',
