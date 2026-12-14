@@ -402,6 +402,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/pawrota/privacy" element={<ProductGuide slug="pawrota" page="privacy" />} />
         <Route path="/app/entryloom/support" element={<ProductGuide slug="entryloom" page="support" />} />
         <Route path="/app/entryloom/privacy" element={<ProductGuide slug="entryloom" page="privacy" />} />
+        <Route path="/app/cagegrid/support" element={<ProductGuide slug="cagegrid" page="support" />} />
+        <Route path="/app/cagegrid/privacy" element={<ProductGuide slug="cagegrid" page="privacy" />} />
+        <Route path="/app/lunadial/support" element={<ProductGuide slug="lunadial" page="support" />} />
+        <Route path="/app/lunadial/privacy" element={<ProductGuide slug="lunadial" page="privacy" />} />
         <Route path="/app/cardgrove/privacy" element={<CardGrove privacy />} />
         <Route path="/app/cardgrove/support" element={<CardGrove />} />
         <Route path="/app/spanmark/privacy" element={<SpanmarkPrivacy />} />

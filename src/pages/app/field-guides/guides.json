@@ -10,5 +10,17 @@
     "name": "EntryLoom",
     "krSupport": "날짜를 정해 글을 쓰고, 다시 읽을 글에는 갈피를 꽂아 두세요. 한글 단어 중간의 몇 글자만 입력해도 찾을 수 있습니다. 같은 일자의 지난 글을 돌아보거나 기기 인증으로 잠글 수 있습니다. 계정과 자체 클라우드 동기화 없이 기기에 저장됩니다. 글쓰기, 검색, 잠금, 예전 글 읽기는 무료입니다. 한 번 구매하면 전체 글을 날짜순 텍스트 파일로 내보낼 수 있습니다. 내보낸 파일에는 앱 잠금이 적용되지 않습니다.",
     "enSupport": "Write a dated entry and bookmark a line worth revisiting. Search inside Korean words and English sentences. Revisit writing from the same day of an earlier month. Enable device authentication for the journal. No account or custom cloud sync is required. Write, search, lock and read your history for free. One purchase unlocks a chronological text archive. Your exported file is not protected by the journal lock."
+  },
+  "cagegrid": {
+    "ko": "킬러격자",
+    "name": "CageGrid",
+    "krSupport": "광고와 에너지 제한 없이 9×9 킬러 스도쿠를 오프라인으로 즐길 수 있습니다. 점선 케이지를 탭하면 현재 보드 상태에 맞게 자동으로 필터링된 합계 조합 표가 하단에 표시됩니다. 매일 새로운 데일리 챌린지, 되돌리기, 연필 메모, 45법칙 논리 힌트가 기본 무료로 제공됩니다. CageGrid Pro를 한 번 구매하면 다중 케이지 45법칙 계산기, 전문가·마스터 난이도, 스튜디오 팔레트 4종과 무제한 논리 힌트가 영구 해제됩니다.",
+    "enSupport": "Play 9×9 Killer Sudoku completely offline with zero banner ads or energy timers. Tap any dashed cage to see live candidate sum combinations automatically filtered against your current row, column, and 3×3 placements. Daily challenges, unlimited undo, pencil notes, and logic hints are included free. A single lifetime purchase of CageGrid Pro unlocks the Multi-Cage Rule-of-45 Calculator, Expert & Master difficulties, all 4 studio board palettes, and unlimited logic hints."
+  },
+  "lunadial": {
+    "ko": "달력시계",
+    "name": "LunaDial",
+    "krSupport": "인터넷 없이 오늘의 달 위상, 조도(%), 월령, 음력 날짜, 한국식 7물때(사리·조금·무시), 월출·남중·월몰 예상 시각을 한눈에 확인합니다. 다이얼 슬라이더를 좌우로 움직여 ±15일 달 모양을 바로 살펴보고, 월간 달력에서 원하는 날짜를 탭해 상세 달·물때 정보를 확인할 수 있습니다. LunaDial Pro를 한 번 구매하면 2024–2030년 슈퍼문·월식 연감, 생일·기념일 달 포스터 고해상도 PNG 내보내기, 남반구 전환과 7개 도시 관측소 프리셋이 영구 해제됩니다.",
+    "enSupport": "Check tonight’s live moon phase, illumination percentage, lunar age, traditional Korean lunar date, spring/neap tide index, and approximate moonrise, transit, and moonset times completely offline. Scrub the dial slider across ±15 days or browse the monthly lunar calendar to inspect any date instantly. A single lifetime purchase of LunaDial Pro unlocks the 2024–2030 Supermoon & Lunar Eclipse Almanac, high-resolution Birthday Moon Poster PNG exports, Southern Hemisphere flip, and all 7 observatory city presets."
   }
 }
