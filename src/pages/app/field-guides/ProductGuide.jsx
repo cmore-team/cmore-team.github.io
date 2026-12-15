@@ -19,7 +19,8 @@ export default function ProductGuide({ slug, page }) {
   ]
   if (slug === 'pawrota') policy.push(['알림 · Reminders', '알림은 허용한 기기에서만 예약됩니다. Reminders are scheduled locally with permission.'])
   if (slug === 'entryloom') policy.push(['잠금 · Lock', '인증은 기기에서 처리됩니다. 내보낸 텍스트 파일은 잠기지 않습니다. Device authentication is handled by the system. Exported text is not locked.'])
-  if (slug === 'solguard') policy.push(['위치 권한 없음 및 알림 · No GPS & Reminders', '선가드는 GPS 위치 권한을 요청하지 않습니다. 선택한 도시, 직접 좌표, 가족 피부 프로필과 선크림 기록은 기기 내부에만 저장되며, 덧바르기 알림은 허용한 기기에서만 로컬로 예약됩니다. SolGuard never requests GPS or CoreLocation access. Selected cities, custom coordinates, skin profiles and sunscreen logs stay on device, and reapply reminders are scheduled locally only when permitted.'])
+  if (info.policyNote) policy.push(info.policyNote)
+  const contact = info.contact || 'hunny3790@gmail.com'
   return <main className="min-h-screen bg-slate-950 text-slate-100 px-6 py-14">
     <article className="max-w-2xl mx-auto">
       <Link className="tracking-widest text-cyan-300" to="/">CMORE</Link>
@@ -28,7 +29,7 @@ export default function ProductGuide({ slug, page }) {
       {(privacy ? policy : help).map(([heading, text]) =>
         <section key={heading} className="my-8"><h2 className="text-xl font-bold mb-2">{heading}</h2><p className="leading-7 text-slate-200">{text}</p></section>)}
       <footer className="border-t border-slate-700 pt-6 flex flex-wrap gap-6 underline">
-        <a href="mailto:hunny3790@gmail.com">hunny3790@gmail.com</a>
+        <a href={`mailto:${contact}`}>{contact}</a>
         <Link to={'/app/' + slug + (privacy ? '/support/' : '/privacy/')}>{privacy ? '지원 · Support' : '개인정보 · Privacy'}</Link>
       </footer>
     </article>

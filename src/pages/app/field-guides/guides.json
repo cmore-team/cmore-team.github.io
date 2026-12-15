@@ -27,6 +27,12 @@
     "ko": "선가드",
     "name": "SolGuard",
     "krSupport": "위치 권한(GPS)과 인터넷 연결 없이 NOAA/Meeus 태양 고도 방정식과 대기 광학 모델로 현재 자외선 지수, 오늘의 시간별 UV 곡선, 피츠패트릭 피부 타입 I–VI 맨피부 안전 노출 시간, 비타민 D 합성 창, SPF 15/30/50+ 및 물놀이(40분 상한) 선크림 덧바르기 타이머를 계산합니다. 전 세계 42개 도시 검색·선택과 핵심 타이머는 영구 무료이며, SolGuard Pro(월간·연간 구독 또는 평생 이용)를 통해 해변 모래(+15%)·수면(+10%)·설원(+45%) 반사 보정, 해발 고도(+10%/1,000m) 보정, 무제한 관심 도시·직접 좌표, 최대 5명 가족 피부 프로필 및 CSV 내보내기를 사용할 수 있습니다. 참고용 천문 추정치이며 의학적 진단이나 처방을 대체하지 않습니다.",
-    "enSupport": "Calculate live astronomical UV index, today’s hourly UV arc, Fitzpatrick Skin Type I–VI bare-skin safe minutes, Vitamin D synthesis windows, and dermatology-capped SPF 15/30/50+ or 40-minute Swim sunscreen reapply countdowns 100% offline with zero GPS permissions required. All 42 built-in global cities, live UV gauge, skin-type safe minutes, and SPF timer stay free forever. SolGuard Pro (Monthly, Annual with 3-day free trial, or Lifetime) unlocks surface albedo reflection (Beach Sand +15%, Water +10%, Alpine Snow +45%), altitude UV boost (+10% per 1,000 m), unlimited watchlist and custom coordinates, up to 5 family skin profiles, and CSV log export. Estimates are informational astronomical guidance and not medical advice."
+    "enSupport": "Calculate live astronomical UV index, today’s hourly UV arc, Fitzpatrick Skin Type I–VI bare-skin safe minutes, Vitamin D synthesis windows, and dermatology-capped SPF 15/30/50+ or 40-minute Swim sunscreen reapply countdowns 100% offline with zero GPS permissions required. All 42 built-in global cities, live UV gauge, skin-type safe minutes, and SPF timer stay free forever. SolGuard Pro (Monthly, Annual with 3-day free trial, or Lifetime) unlocks surface albedo reflection (Beach Sand +15%, Water +10%, Alpine Snow +45%), altitude UV boost (+10% per 1,000 m), unlimited watchlist and custom coordinates, up to 5 family skin profiles, and CSV log export. Estimates are informational astronomical guidance and not medical advice.",
+    "contact": "contact@cmore.dev",
+    "policyNote": [
+      "위치 권한 없음 및 알림 · No GPS & Reminders",
+      "선가드는 GPS 위치 권한을 요청하지 않습니다. 선택한 도시, 직접 좌표, 가족 피부 프로필과 선크림 기록은 기기 내부에만 저장되며, 덧바르기 알림은 허용한 기기에서만 로컬로 예약됩니다. SolGuard never requests GPS or CoreLocation access. Selected cities, custom coordinates, skin profiles and sunscreen logs stay on device, and reapply reminders are scheduled locally only when permitted."
+    ],
+    "_iosforge": "5712d51182187c0626562200ca4c41a122b8be3efbde8c9916cb66aa97cc5fc4"
   }
 }

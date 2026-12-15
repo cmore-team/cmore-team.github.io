@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -255,11 +256,19 @@ function withMeta(html, route, { title, description, image, appStoreId }) {
   return replaced
 }
 
+const guides = JSON.parse(readFileSync(new URL('../src/pages/app/field-guides/guides.json', import.meta.url), 'utf8'))
 const indexHtml = readFileSync(indexPath, 'utf8')
 for (const route of routes) {
   const routeDir = join(distDir, route)
   mkdirSync(routeDir, { recursive: true })
-  if (meta[route]) {
+  const [prefix, slug, page] = route.split('/')
+  if (prefix === 'app' && ['privacy', 'support'].includes(page) && guides[slug]?._iosforge) {
+    const { _iosforge, ...guide } = guides[slug]
+    const digest = createHash('sha256').update(JSON.stringify(guide)).digest('hex')
+    if (digest !== _iosforge) throw new Error(`Update ${slug} through iosforge`)
+    const marker = `<meta name="iosforge-guide" content="${slug}/${page}/${digest}">`
+    writeFileSync(join(routeDir, 'index.html'), indexHtml.replace('</head>', marker + '</head>'))
+  } else if (meta[route]) {
     writeFileSync(join(routeDir, 'index.html'), withMeta(indexHtml, route, meta[route]))
   } else {
     copyFileSync(indexPath, join(routeDir, 'index.html'))
