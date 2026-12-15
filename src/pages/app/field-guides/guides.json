@@ -22,5 +22,11 @@
     "name": "LunaDial",
     "krSupport": "인터넷 없이 오늘의 달 위상, 조도(%), 월령, 음력 날짜, 한국식 7물때(사리·조금·무시), 월출·남중·월몰 예상 시각을 한눈에 확인합니다. 다이얼 슬라이더를 좌우로 움직여 ±15일 달 모양을 바로 살펴보고, 월간 달력에서 원하는 날짜를 탭해 상세 달·물때 정보를 확인할 수 있습니다. LunaDial Pro를 한 번 구매하면 2024–2030년 슈퍼문·월식 연감, 생일·기념일 달 포스터 고해상도 PNG 내보내기, 남반구 전환과 7개 도시 관측소 프리셋이 영구 해제됩니다.",
     "enSupport": "Check tonight’s live moon phase, illumination percentage, lunar age, traditional Korean lunar date, spring/neap tide index, and approximate moonrise, transit, and moonset times completely offline. Scrub the dial slider across ±15 days or browse the monthly lunar calendar to inspect any date instantly. A single lifetime purchase of LunaDial Pro unlocks the 2024–2030 Supermoon & Lunar Eclipse Almanac, high-resolution Birthday Moon Poster PNG exports, Southern Hemisphere flip, and all 7 observatory city presets."
+  },
+  "solguard": {
+    "ko": "선가드",
+    "name": "SolGuard",
+    "krSupport": "위치 권한(GPS)과 인터넷 연결 없이 NOAA/Meeus 태양 고도 방정식과 대기 광학 모델로 현재 자외선 지수, 오늘의 시간별 UV 곡선, 피츠패트릭 피부 타입 I–VI 맨피부 안전 노출 시간, 비타민 D 합성 창, SPF 15/30/50+ 및 물놀이(40분 상한) 선크림 덧바르기 타이머를 계산합니다. 전 세계 42개 도시 검색·선택과 핵심 타이머는 영구 무료이며, SolGuard Pro(월간·연간 구독 또는 평생 이용)를 통해 해변 모래(+15%)·수면(+10%)·설원(+45%) 반사 보정, 해발 고도(+10%/1,000m) 보정, 무제한 관심 도시·직접 좌표, 최대 5명 가족 피부 프로필 및 CSV 내보내기를 사용할 수 있습니다. 참고용 천문 추정치이며 의학적 진단이나 처방을 대체하지 않습니다.",
+    "enSupport": "Calculate live astronomical UV index, today’s hourly UV arc, Fitzpatrick Skin Type I–VI bare-skin safe minutes, Vitamin D synthesis windows, and dermatology-capped SPF 15/30/50+ or 40-minute Swim sunscreen reapply countdowns 100% offline with zero GPS permissions required. All 42 built-in global cities, live UV gauge, skin-type safe minutes, and SPF timer stay free forever. SolGuard Pro (Monthly, Annual with 3-day free trial, or Lifetime) unlocks surface albedo reflection (Beach Sand +15%, Water +10%, Alpine Snow +45%), altitude UV boost (+10% per 1,000 m), unlimited watchlist and custom coordinates, up to 5 family skin profiles, and CSV log export. Estimates are informational astronomical guidance and not medical advice."
   }
 }

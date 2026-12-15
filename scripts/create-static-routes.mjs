@@ -203,6 +203,8 @@ const routes = [
   'app/cagegrid/support',
   'app/lunadial/privacy',
   'app/lunadial/support',
+  'app/solguard/privacy',
+  'app/solguard/support',
   'app/entryloom/privacy',
   'app/cardgrove/privacy',
   'app/cardgrove/support',
