@@ -195,6 +195,7 @@ const routes = [
   'app/stillfast/support',
   'app/tallytray/privacy',
   'app/tallytray/support',
+  'app/shield',
   'app/shield/privacy',
   'app/shield/support',
   'app/pawrota/support',
@@ -231,6 +232,12 @@ const meta = {
     description: 'Read, assemble 2D syllable blocks (ㅎ+ㅏ+ㄴ→한), hear native audio, and trace all 40 Korean letters until Romanization disappears. Zero ads, 100% on-device.',
     image: `${siteUrl}/app/haruhangul/og.png`,
     appStoreId: '6844860173',
+  },
+  'app/shield': {
+    title: 'Shield — Deep Focus App Blocker for iPhone',
+    description: '120Hz OLED liquid focus bar, native Apple FamilyControls blocking, Strict & Mac-Only lock, Dynamic Island Live Activity, Pen 2 E2EE Mac QR relay, and OLED Focus Proof card. Zero accounts, 100% on-device.',
+    image: `${siteUrl}/app/shield/og.png`,
+    appStoreId: '6845894674',
   },
 }
 

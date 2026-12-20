@@ -190,6 +190,7 @@ import StillfastPrivacy from './pages/app/stillfast/Privacy'
 import StillfastSupport from './pages/app/stillfast/Support'
 import TallytrayPrivacy from './pages/app/tallytray/Privacy'
 import TallytraySupport from './pages/app/tallytray/Support'
+import ShieldPage from './pages/app/shield/ShieldPage'
 import ShieldPrivacy from './pages/app/shield/Privacy'
 import ShieldSupport from './pages/app/shield/Support'
 import ProductGuide from './pages/app/field-guides/ProductGuide'
@@ -396,6 +397,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/stillfast/support" element={<StillfastSupport />} />
         <Route path="/app/tallytray/privacy" element={<TallytrayPrivacy />} />
         <Route path="/app/tallytray/support" element={<TallytraySupport />} />
+        <Route path="/app/shield" element={<ShieldPage />} />
         <Route path="/app/shield/privacy" element={<ShieldPrivacy />} />
         <Route path="/app/shield/support" element={<ShieldSupport />} />
         <Route path="/app/pawrota/support" element={<ProductGuide slug="pawrota" page="support" />} />

@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
-import { ArrowLeft } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight } from 'lucide-react'
 import logoWhite from '../../../assets/CMORE_logo_white.svg'
+
+const APP_STORE_URL = 'https://apps.apple.com/app/id6845894674'
 
 export default function ShieldPrivacy() {
   return (
@@ -10,10 +12,21 @@ export default function ShieldPrivacy() {
           <Link to="/" className="flex items-center">
             <img src={logoWhite} alt="CMORE" className="h-6" />
           </Link>
-          <Link to="/" className="flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors">
-            <ArrowLeft className="w-4 h-4" />
-            CMORE
-          </Link>
+          <div className="flex items-center gap-4">
+            <a
+              href={APP_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-sm text-[#4CE3AB] hover:text-white transition-colors"
+            >
+              App Store
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
+            <Link to="/app/shield" className="flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors">
+              <ArrowLeft className="w-4 h-4" />
+              Shield
+            </Link>
+          </div>
         </div>
       </nav>
       <main className="max-w-3xl mx-auto px-6 pt-28 pb-20">

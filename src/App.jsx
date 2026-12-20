@@ -26,6 +26,7 @@ import anzanIcon from './assets/anzan-icon.png'
 import anzanDaily from './assets/anzan-shot-daily.svg'
 import anzanFlash from './assets/anzan-shot-flash.svg'
 import anzanResults from './assets/anzan-shot-results.svg'
+import shieldIcon from './assets/shield-icon.png'
 import cmoreMark from './assets/cmore-mark.svg'
 
 const NAV_LINKS = [
@@ -47,7 +48,7 @@ const MARQUEE = [
 ]
 
 const STATS = [
-  { value: '3', label: 'Apps shipping' },
+  { value: '4', label: 'Apps shipping' },
   { value: '4', label: 'Free web tools' },
   { value: '100%', label: 'On-device' },
 ]
@@ -92,6 +93,21 @@ const PROJECTS = [
       { to: '/app/anzan/privacy', label: 'Privacy' },
     ],
     tags: ['Practice', 'iOS', 'Local-first'],
+  },
+  {
+    name: 'Shield',
+    role: 'Deep focus app blocker',
+    desc: '120Hz OLED liquid focus bar, native Apple FamilyControls blocking, Strict & Mac-Only lock, Dynamic Island, Pen 2 E2EE Mac QR relay, and OLED Focus Proof cards.',
+    icon: ShieldCheck,
+    iconImage: shieldIcon,
+    accent: '#4CE3AB',
+    status: 'Live on iOS',
+    links: [
+      { to: '/app/shield', label: 'Overview' },
+      { to: '/app/shield/support', label: 'Support' },
+      { to: '/app/shield/privacy', label: 'Privacy' },
+    ],
+    tags: ['Focus', 'iOS', 'On-device'],
   },
   {
     name: 'Catch Note',
