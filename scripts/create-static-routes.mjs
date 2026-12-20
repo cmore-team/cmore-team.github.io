@@ -94,6 +94,8 @@ const routes = [
   'app/sizebridge/support',
   'app/barload/privacy',
   'app/barload/support',
+  'app/balancelift/privacy',
+  'app/balancelift/support',
   'app/sunarc/privacy',
   'app/sunarc/support',
   'app/stitchgauge/privacy',

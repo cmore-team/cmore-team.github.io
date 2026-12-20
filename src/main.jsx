@@ -89,6 +89,8 @@ import SizebridgePrivacy from './pages/app/sizebridge/Privacy'
 import SizebridgeSupport from './pages/app/sizebridge/Support'
 import BarloadPrivacy from './pages/app/barload/Privacy'
 import BarloadSupport from './pages/app/barload/Support'
+import BalanceliftPrivacy from './pages/app/balancelift/Privacy'
+import BalanceliftSupport from './pages/app/balancelift/Support'
 import SunarcPrivacy from './pages/app/sunarc/Privacy'
 import SunarcSupport from './pages/app/sunarc/Support'
 import StitchgaugePrivacy from './pages/app/stitchgauge/Privacy'
@@ -296,6 +298,8 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         <Route path="/app/sizebridge/support" element={<SizebridgeSupport />} />
         <Route path="/app/barload/privacy" element={<BarloadPrivacy />} />
         <Route path="/app/barload/support" element={<BarloadSupport />} />
+        <Route path="/app/balancelift/privacy" element={<BalanceliftPrivacy />} />
+        <Route path="/app/balancelift/support" element={<BalanceliftSupport />} />
         <Route path="/app/sunarc/privacy" element={<SunarcPrivacy />} />
         <Route path="/app/sunarc/support" element={<SunarcSupport />} />
         <Route path="/app/stitchgauge/privacy" element={<StitchgaugePrivacy />} />
